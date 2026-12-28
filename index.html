@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>光伏反内卷政策图谱｜2026年12月28日</title>
+<style>:root{
+  --bg:#f4f1ea;--paper:#fffdf8;--ink:#17232d;--muted:#68747c;--line:#e2dcd0;
+  --blue:#2f5d82;--orange:#d97a2b;--green:#2f7d6a;--red:#a6423a;--purple:#76539c;
+  --shadow:0 12px 32px rgba(37,45,50,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:radial-gradient(circle at 15% 0,#fff9ef 0,transparent 32%),radial-gradient(circle at 90% 10%,#eef4f1 0,transparent 28%),var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Source Han Sans SC",system-ui,sans-serif;line-height:1.68;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}button{color:inherit;cursor:pointer}a{color:inherit;text-decoration:none}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(226,220,208,.9)}
+.topbar-inner{max-width:1280px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.brand-dot{width:24px;height:24px;border-radius:8px;background:linear-gradient(135deg,var(--orange),#b7472a);position:relative;box-shadow:0 4px 10px rgba(217,122,43,.3)}
+.brand-dot:after{content:"";position:absolute;inset:7px;border:2px solid #fff;border-radius:50%}
+.nav{display:flex;gap:2px;overflow:auto;margin-left:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:13px;color:var(--muted);padding:6px 11px;border-radius:999px;white-space:nowrap}.nav a:hover{background:#f1ece2;color:var(--ink)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.hero{padding:60px 0 28px;display:grid;grid-template-columns:1.35fr .85fr;gap:38px;align-items:end}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b9622a;font-weight:800}
+.hero h1{font-size:clamp(38px,5.1vw,68px);line-height:1.08;letter-spacing:-.035em;margin:14px 0 18px;font-weight:850}
+.hero h1 span{color:var(--orange)}
+.lede{font-size:17px;color:#53616a;max-width:720px;margin:0}
+.verdict{background:var(--ink);color:#fff;border-radius:26px;padding:26px 28px 24px;position:relative;overflow:hidden;box-shadow:0 22px 50px rgba(23,35,45,.2)}
+.verdict:before{content:"";position:absolute;right:-50px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(217,122,43,.42),transparent 68%)}
+.verdict .tag{display:inline-flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#ffd8b0;font-weight:800}
+.verdict .tag:before{content:"";width:18px;height:2px;background:var(--orange)}
+.verdict p{font-size:19px;line-height:1.62;font-weight:650;margin:12px 0 0;color:#fff;position:relative}
+.verdict small{display:block;margin-top:14px;color:#b9c5cc;font-size:12px;position:relative}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 6px}
+.stat{background:rgba(255,253,248,.82);border:1px solid var(--line);border-radius:18px;padding:16px 19px}
+.stat b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.04em}.stat span{display:block;margin-top:7px;color:var(--muted);font-size:12.5px}
+.quick-note{font-size:12px;color:#7c858a;margin-top:10px}
+section{padding:44px 0 10px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.section-head h2{font-size:clamp(24px,2.7vw,34px);line-height:1.2;letter-spacing:-.025em;margin:5px 0 0}
+.section-head p{max-width:520px;margin:0;color:var(--muted);font-size:13px}
+.logic-flow{display:grid;gap:15px}
+.stage{display:grid;grid-template-columns:62px 1fr;gap:16px;position:relative}
+.stage:not(:last-child)::before{content:"";position:absolute;left:30px;top:48px;bottom:-15px;width:2px;background:linear-gradient(#d8d1c5,#e8e2d8);z-index:0}
+.stage-node{width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;position:relative;z-index:1;box-shadow:0 5px 14px rgba(23,35,45,.16)}
+.stage:nth-child(3n+1) .stage-node{background:#b9622a}.stage:nth-child(3n+2) .stage-node{background:#2f5d82}.stage:nth-child(3n) .stage-node{background:#2f7d6a}
+.stage-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:19px 23px 21px;box-shadow:var(--shadow)}
+.stage-kicker{font-size:11px;letter-spacing:.1em;color:var(--muted);font-weight:700}
+.stage-card h3{font-size:20px;line-height:1.3;margin:6px 0 8px;letter-spacing:-.02em}
+.stage-card p{font-size:13.5px;color:#4f5e67;margin:0}.stage-card p strong{color:var(--ink)}
+.problem-grid,.exec-grid,.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.problem{background:#f7f3eb;border-radius:15px;padding:12px 14px}.problem b{display:block;font-size:13px;margin-bottom:4px}.problem span{display:block;font-size:12.5px;color:#5d6a72;line-height:1.55}.problem em{font-style:normal;color:#a6423a;font-weight:700}
+.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity}
+.rail-card{flex:0 0 225px;text-align:left;background:#fffaf2;border:1px solid #eadfce;border-radius:16px;padding:13px 15px;scroll-snap-align:start;transition:.2s}
+.rail-card:hover{border-color:var(--orange);transform:translateY(-2px);box-shadow:0 8px 18px rgba(185,98,42,.1)}
+.rail-date{display:block;font-size:11px;font-weight:800;color:#b9622a;line-height:1.4}.rail-title{display:block;font-size:13.5px;font-weight:700;line-height:1.48;margin:6px 0}.rail-org{display:block;font-size:11.5px;color:#7a858c}
+.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.tool-card{text-align:left;background:#fff;border:1px solid var(--line);border-top:4px solid var(--tool);border-radius:16px;padding:13px 14px;transition:.2s;position:relative}
+.tool-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#cfc6b7}
+.tool-icon{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:9px;background:var(--toolbg);color:var(--tool);font-weight:800;font-size:15px}
+.tool-name{display:block;font-weight:800;font-size:15px;margin-top:8px}.tool-short{display:block;font-size:11.5px;color:var(--tool);font-weight:700;margin-top:2px}
+.tool-count{position:absolute;right:12px;top:14px;font-size:11px;color:var(--muted);background:#f5f0e7;border-radius:999px;padding:2px 8px}
+.tool-desc{display:block;font-size:12px;color:#5f6c74;line-height:1.55;margin-top:8px;min-height:56px}
+.tool-examples{display:block;font-size:11px;color:#8a9499;line-height:1.45;margin-top:8px;border-top:1px dashed #eee7db;padding-top:7px}
+.exec-grid{grid-template-columns:repeat(4,1fr)}.exec-item{background:#f7f4ed;border-radius:15px;padding:12px 14px}.exec-item b{display:block;font-size:12px;color:#b9622a;letter-spacing:.03em}.exec-item strong{display:block;font-size:14px;margin:4px 0 3px}.exec-item span{display:block;font-size:12px;color:#606d75;line-height:1.55}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.chip{font-size:12px;padding:5px 10px;border-radius:999px;background:#f1ece2;color:#5b6871;border:1px solid transparent}.chip.warn{background:#fae9dc;color:#924912}.chip.red{background:#f6e2de;color:#8e332a}
+.metric-grid{grid-template-columns:repeat(4,1fr)}.metric{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:13px 15px}.metric b{display:block;font-size:12px;color:var(--muted)}.metric strong{display:block;font-size:15px;margin:3px 0 4px}.metric span{display:block;font-size:12px;color:#606d75;line-height:1.5}
+.market-box{margin-top:14px;background:#f1f5f3;border:1px solid #d9e7e0;border-radius:20px;padding:17px 20px}
+.market-top h4{margin:0;font-size:15px}.market-top p{margin:4px 0 0;font-size:12px;color:#5d6e6a;max-width:900px}
+.market-numbers{display:flex;gap:22px;flex-wrap:wrap;margin:10px 0 4px}.mnum b{display:block;font-size:20px;line-height:1.2;letter-spacing:-.03em}.mnum span{display:block;font-size:11px;color:#6c7975;margin-top:2px}.mnum.up b{color:#b04a3a}.mnum.down b{color:#2f7d6a}
+.mini-charts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}.chart-card{background:rgba(255,255,255,.72);border:1px solid #dbe7e1;border-radius:14px;padding:9px 11px 3px}.chart-card h5{margin:0 0 2px;font-size:11px;color:#687873;font-weight:700}.chart-card svg{width:100%;height:auto;display:block}.chart-axis{font-size:9px;fill:#8a9693;font-family:"Microsoft YaHei",sans-serif}.chart-value{font-size:11px;fill:#b9622a;font-weight:800;font-family:"Microsoft YaHei",sans-serif}
+.matrix-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:start;margin-top:14px}
+.matrix-box,.anchor-box,.note-box{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:17px 19px;box-shadow:var(--shadow)}
+.matrix-box h3,.anchor-box h3,.note-box h3{margin:0 0 4px;font-size:15px}.matrix-box p,.anchor-box p,.note-box p{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+#matrixChart{width:100%;height:auto;display:block;background:#fbf8f1;border-radius:14px}
+.axis-label{font-size:11px;fill:#67757b;font-family:"Microsoft YaHei",sans-serif}.quad-label{font-size:10px;fill:#a2aaa9;font-family:"Microsoft YaHei",sans-serif}.point-label{font-size:10px;fill:#28343c;font-family:"Microsoft YaHei",sans-serif;font-weight:700}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:#6d797f;margin-top:8px}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.anchor-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:9px}.anchor-list li{font-size:12.5px;line-height:1.55;padding-left:15px;position:relative}.anchor-list li:before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:#2f7d6a}.anchor-list b{color:var(--ink)}.anchor-list .muted{color:var(--muted)}
+.note-list{margin:8px 0 0;padding-left:18px;font-size:12.5px;color:#4d5c64;line-height:1.65}.note-list li{margin-bottom:5px}
+.scenario-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px}
+.scenario{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--sc);border-radius:20px;padding:19px 19px 17px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.scenario.base{--sc:#2f5d82}.scenario.accelerate{--sc:#b9622a}.scenario.miss{--sc:#7b6e62}
+.scenario-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.scenario-name{font-weight:850;font-size:17px;color:var(--sc)}.weight{font-size:11px;background:color-mix(in srgb,var(--sc) 10%,white);color:var(--sc);font-weight:800;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.scenario .path{font-size:13px;font-weight:700;margin:10px 0 12px;line-height:1.55}
+.scenario ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:12.5px;color:#4e5c64}.scenario li{padding-left:14px;position:relative;line-height:1.55}.scenario li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--sc);opacity:.65}.scenario li b{color:var(--ink)}
+.scenario .foot{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:11.5px;color:#7a858c;margin-top:14px}
+.scenario-note{font-size:11.5px;color:#899397;margin:10px 0 0}
+.calendar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+.cal{display:flex;gap:12px;align-items:flex-start;background:#f8f5ee;border-radius:14px;padding:10px 13px}.cal-date{flex:0 0 92px;font-size:12px;font-weight:800;color:#b9622a}.cal-text{font-size:12.5px;color:#46545d;line-height:1.5}.cal-text b{color:var(--ink)}.cal-small{font-size:11px;color:#899397;margin-left:4px}
+.filter-bar{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:14px 16px;box-shadow:var(--shadow)}
+.filter-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.search-wrap{position:relative;flex:1 1 240px;min-width:200px}.search-wrap input{width:100%;border:1px solid #dfd8cb;background:#fff;border-radius:12px;padding:10px 34px 10px 12px;font-size:13px;outline:none;color:var(--ink)}.search-wrap input:focus{border-color:#c08a61;box-shadow:0 0 0 3px rgba(217,122,43,.12)}.search-wrap:after{content:"⌕";position:absolute;right:11px;top:7px;font-size:18px;color:#9a9488;pointer-events:none}
+.filter-top label{font-size:12px;color:#5c6971;display:flex;align-items:center;gap:6px;white-space:nowrap;cursor:pointer}.filter-top input[type=checkbox]{accent-color:#b9622a;width:14px;height:14px}
+.reset-btn{border:1px solid #dfd8cb;background:#fff;border-radius:10px;padding:8px 11px;font-size:12px;color:#68747c}.reset-btn:hover{border-color:#c08a61;color:#a14d22}
+.result-line{font-size:11.5px;color:#899397;margin:8px 2px 0}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.chip-btn{border:1px solid transparent;background:#f3eee5;border-radius:999px;padding:6px 10px;font-size:12px;color:#5d6870;display:inline-flex;gap:5px;align-items:center;transition:.18s}.chip-btn b{font-size:11px;opacity:.65}.chip-btn:hover{border-color:#d6cbbb}.chip-btn.active{background:var(--catbg,#17232d);color:var(--cat,#fff);border-color:var(--cat,#17232d);font-weight:800}.chip-btn.active b{opacity:.8}
+.timeline{display:grid;gap:24px;margin-top:18px}
+.phase-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}.phase-no{flex:0 0 34px;height:34px;border-radius:11px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;margin-top:2px}.phase-date{font-size:11px;font-weight:800;letter-spacing:.06em;color:#b9622a}.phase-head h3{margin:2px 0 2px;font-size:17px;letter-spacing:-.01em;line-height:1.35}.phase-head p{margin:0;color:#6a767d;font-size:12px;line-height:1.55}.phase-count{margin-left:auto;flex:0 0 auto;font-size:11px;color:#8a9499;background:#f1ece2;border-radius:999px;padding:3px 9px;margin-top:2px}
+.policy-list{display:grid;gap:7px;margin-left:46px}
+.p-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.18s}.p-card:hover{border-color:#d5cabb;box-shadow:0 5px 14px rgba(40,45,45,.045)}.p-card.is-key{border-left:3px solid #d97a2b}.p-card[open]{border-color:#d3a174;box-shadow:0 10px 24px rgba(160,91,38,.08)}
+.p-card summary{list-style:none;display:grid;grid-template-columns:100px 1fr auto auto;gap:12px;align-items:center;padding:11px 13px;cursor:pointer}.p-card summary::-webkit-details-marker{display:none}
+.p-date{font-size:11px;line-height:1.4;color:#7a858b;font-weight:700}.key-badge{display:inline-block;margin-top:4px;font-size:9px;font-weight:800;color:#a14d22;background:#fae6d4;border-radius:4px;padding:1px 5px}
+.p-title{font-size:13.5px;font-weight:700;line-height:1.45;color:#223039}.p-cat{font-size:11px;color:var(--cat);background:var(--catbg);border-radius:999px;padding:3px 8px;white-space:nowrap;font-weight:700}.p-mini-scores{display:flex;gap:5px;font-size:10px;color:#7e898e;white-space:nowrap}.p-mini-scores span{background:#f4efe6;border-radius:5px;padding:2px 5px}
+.p-body{padding:0 13px 14px;border-top:1px dashed #e8e1d6;background:#fffcf6}.p-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11px;color:#69757c;padding:10px 0 4px}.p-meta b{color:#9a8d7a;font-weight:700;margin-right:3px}
+.p-scores-full{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin:5px 0 8px;max-width:520px}
+.score-row{display:grid;grid-template-columns:76px 1fr 27px;gap:7px;align-items:center;font-size:11px;margin:3px 0}.score-label{color:#738087}.bar{height:6px;background:#e9e3d8;border-radius:999px;overflow:hidden;display:block}.bar i{display:block;height:100%;border-radius:inherit}.score-num{font-size:11px;color:#4e5a61;text-align:right}
+.p-summary{font-size:13px;line-height:1.75;color:#3f4e57;margin:8px 0 0;white-space:pre-line}
+.rumor-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:14px}
+.rumor-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:17px 19px 15px;box-shadow:var(--shadow);position:relative}.rumor-card.partial{border-top:4px solid #c27a2d}.rumor-card.unverified{border-top:4px solid #9b8770}.rumor-card.verified{border-top:4px solid #2f7d6a}
+.rumor-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.rumor-time{font-size:12px;font-weight:800;color:#b9622a;letter-spacing:.02em}.status{font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;white-space:nowrap}.status.partial{background:#fae7cd;color:#8b4b0b}.status.unverified{background:#ede6dc;color:#715f4c}.status.verified{background:#dfefe5;color:#1e6a46}
+.rumor-card h3{font-size:16px;line-height:1.45;margin:8px 0 6px;letter-spacing:-.01em}.rumor-scores{margin:4px 0 8px;max-width:330px}.rumor-bullets{margin:8px 0 0;padding-left:18px;font-size:12.5px;line-height:1.65;color:#46545c}.rumor-bullets li{margin-bottom:4px}
+.rumor-detail{margin-top:10px;border-top:1px dashed #e6dfd2;padding-top:10px}.rumor-detail summary{cursor:pointer;font-size:12px;color:#2f5d82;font-weight:700}.detail-block{margin-top:10px}.detail-block b{font-size:11px;color:#9a8d7a;display:block;margin-bottom:2px}.detail-block p{font-size:12px;line-height:1.7;color:#4d5c64;margin:0;white-space:pre-line}.detail-block .source-text{font-size:11px;word-break:break-all;color:#66757d}
+.text-link{border:0;background:none;padding:0;color:#2f5d82;font-size:12px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.section-note{font-size:12px;color:#899397;margin:12px 2px 0}
+.footer{margin-top:42px;border-top:1px solid var(--line);padding:24px 0 40px;color:#7c878d;font-size:12px;line-height:1.75}.footer b{color:#515f66}.footer .foot-row{display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap}.footer a{color:#2f5d82;text-decoration:underline;text-underline-offset:3px}
+.flash{animation:flash 1.3s ease}@keyframes flash{0%{box-shadow:0 0 0 0 rgba(217,122,43,.5)}100%{box-shadow:0 0 0 14px rgba(217,122,43,0)}}
+@media(max-width:1050px){.hero{grid-template-columns:1fr;gap:24px}.stats{grid-template-columns:repeat(2,1fr)}.tool-grid{grid-template-columns:repeat(2,1fr)}.exec-grid,.metric-grid{grid-template-columns:repeat(2,1fr)}.scenario-grid{grid-template-columns:1fr}.matrix-layout{grid-template-columns:1fr}.rumor-grid{grid-template-columns:1fr}}
+@media(max-width:720px){.wrap{padding:0 15px}.topbar-inner{padding:10px 15px;gap:10px}.brand{font-size:13px}.nav a{font-size:12px;padding:5px 8px}.hero{padding-top:38px}.hero h1{font-size:38px}.lede{font-size:15px}.verdict p{font-size:17px}.section-head{display:block}.section-head p{margin-top:8px}.stage{grid-template-columns:40px 1fr;gap:9px}.stage-node{width:34px;height:34px;font-size:10px}.stage:not(:last-child)::before{left:17px;top:34px}.stage-card{padding:16px 15px}.problem-grid,.exec-grid,.metric-grid,.tool-grid{grid-template-columns:1fr}.tool-desc{min-height:0}.p-card summary{grid-template-columns:1fr auto;gap:4px 8px;padding:11px 12px}.p-date{grid-column:1/-1}.p-title{grid-column:1/-1;font-size:13px}.p-cat{grid-column:1;justify-self:start}.p-mini-scores{grid-column:2;justify-self:end}.policy-list{margin-left:0}.p-body{padding:0 12px 13px}.p-scores-full{grid-template-columns:1fr}.phase-head{flex-wrap:wrap}.phase-count{margin-left:46px}.mini-charts{grid-template-columns:1fr}.calendar-grid{grid-template-columns:1fr}.filter-top{align-items:stretch}.search-wrap{flex-basis:100%}.rumor-card{padding:16px 15px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top"><span class="brand-dot"></span>光伏反内卷 · 政策图谱</a>
+    <nav class="nav" aria-label="页面导航">
+      <a href="#framework">逻辑框架</a><a href="#policies">政策时间线</a><a href="#rumors">小作文核验</a><a href="#matrix">可信度×执行度</a><a href="#scenarios">后续推演</a><a href="#notes">口径说明</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="hero" style="padding-bottom:14px">
+    <div>
+      <div class="eyebrow">Policy Atlas · 2025–2027</div>
+      <h1>反内卷不是让价格<span>涨</span>，<br>而是让竞争回到规则内。</h1>
+      <p class="lede">把 58 条政策、6 条小作文与 1 个期货市场放在同一张图上：谁在定调、用什么工具、执行到哪一步、市场给了多少溢价、接下来验证什么。</p>
+    </div>
+    <div class="verdict">
+      <span class="tag">核心判断</span>
+      <p>供给治理决定“底部”，价格秩序决定“斜率”，真实需求决定“顶部”。目前市场主要在交易前两者的政策预期。</p>
+      <small>截至 2026年12月28日 盘后 · 数据来自工作簿与公开口径</small>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="数据概览">
+    <div class="stat"><b id="statPolicies">58</b><span>条政策记录（2025年8月—2026年12月）</span></div>
+    <div class="stat"><b id="statRumors">6</b><span>条小作文 · 1条官方证实 · 2条部分证实 · 3条未证实</span></div>
+    <div class="stat"><b id="statTools">8</b><span>类政策工具 · 从供给到需求的工具箱</span></div>
+    <div class="stat"><b id="statScenarios">3</b><span>条后续路径 · 基准 / 加速 / 落空</span></div>
+  </div>
+  <p class="quick-note">阅读顺序：先看逻辑框架，再看政策时间线，最后对照小作文与市场验证。所有小作文均标注“未证实/部分证实/官方证实”，不作为落地政策引用。“可信度/执行度”为研究性评分（0–100），不是事实本身。</p>
+
+  <section id="framework">
+    <div class="section-head">
+      <div><div class="eyebrow">01 / Logic</div><h2>先想清楚：这是一套怎样的政策组合拳</h2></div>
+      <p>不是“一个文件解决价格”，而是从问题识别、顶层定调、工具设计，到执行验证与情景演化的六段式链条。</p>
+    </div>
+
+    <div class="logic-flow">
+      <div class="stage">
+        <div class="stage-node">起点</div>
+        <div class="stage-card">
+          <div class="stage-kicker">2023—2025 · 问题从哪里来</div>
+          <h3>供需错配把价格打到现金成本附近，“内卷式竞争”成为宏观问题</h3>
+          <p>光伏产业链在扩产后进入低价竞争：硅料、硅片、电池、组件价格轮番下探，库存高企、开工率不足与亏损面扩大并存。反内卷因此不只是行业自救，而是被放进<strong>全国统一大市场、反不正当竞争、产能治理与高质量发展</strong>的大框架里。</p>
+          <div class="problem-grid">
+            <div class="problem"><b>供给端</b><span>产能过剩 + 同质化竞争，价格信号失灵；单靠企业自律难以退出。</span></div>
+            <div class="problem"><b>价格端</b><span>低于成本销售、账期拉长、协同限产与限价游走在反垄断红线附近。</span></div>
+            <div class="problem"><b>需求端</b><span>装机增长但消纳承压、利用率红线与市场化交易推进；出口退税取消与技术出口管理改变外部环境。</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-node">定调</div>
+        <div class="stage-card">
+          <div class="stage-kicker">2025.08—2026.03 · 从座谈到顶层文件</div>
+          <h3>“反内卷”从行业座谈上升为中央经济工作与政府工作报告的任务</h3>
+          <p>2025年8月19日六部门光伏产业座谈会是起点；2025年12月18日行业年度大会继续强调自律与质量；2026年1月6日市场监管总局约谈、1月9日叫停协会推动的限价自律、3月5日政府工作报告提出“深入整治内卷式竞争”。这条线的关键词是：<strong>规范化、法治化、市场化</strong>，不是简单的行政涨价。</p>
+          <div class="chip-row"><span class="chip">六部门座谈会 2025.8.19</span><span class="chip">中央经济工作会议 2025.12</span><span class="chip">政府工作报告 2026.3.5</span><span class="chip warn">反垄断约谈 / 自律叫停 2026.1</span></div>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-node">工具</div>
+        <div class="stage-card">
+          <div class="stage-kicker">2026 · 八类工具同时上桌</div>
+          <h3>供给、价格、标准、财税、需求、自律、交易与预期，各管一段</h3>
+          <p>这套组合拳真正的“硬约束”是<strong>标准、法律、合规与环保安全</strong>；行业自律和收储配额更多是“软约束/预期”。财税与需求政策影响中长期供需，但不直接决定短期价格。点击下面任一工具卡，可跳到对应政策并自动筛选。</p>
+          <div class="tool-grid" id="toolGrid"></div>
+          <p style="margin:10px 0 0;font-size:12px;color:#899397">注：一条政策常同时使用多个工具；工具卡显示的是主工具分类下的政策数，不代表该政策只属于这一类。</p>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-node">执行</div>
+        <div class="stage-card">
+          <div class="stage-kicker">2026.07—2027 · 从“喊话”到“可执行规则”</div>
+          <h3>成本核算、价格合规、强标实施、央企整合：执行链正在补课</h3>
+          <p>2026年7月31日市场监管总局发布价格合规指引；9月3日发改委、市场监管总局发布《关于重点工业品价格无序竞争成本核算的指导意见》（发改价格〔2026〕1303号）；10月16日工信部就《光伏制造行业规范条件（2026年本）》及管理办法公开征求意见；12月25—26日全国工业和信息化工作会议把“综合整治无序非理性竞争，做好光伏、锂电池等产能调控”列为2027年重点工作。</p>
+          <div class="exec-grid">
+            <div class="exec-item"><b>硬约束</b><strong>能耗 / 安全 / 质量 / 价格法</strong><span>有标准号、实施日、监督检查与处罚条款，能真正改变供给。</span></div>
+            <div class="exec-item"><b>半硬约束</b><strong>成本核算 / 价格合规 / 规范条件</strong><span>有规则但需企业自查、协会/地方执行；看后续处罚与整改案例。</span></div>
+            <div class="exec-item"><b>软约束</b><strong>协会自律 / 闭门会 / 倡议</strong><span>反垄断约束下难形成价格联盟；更多是预期管理与信息沟通。</span></div>
+            <div class="exec-item"><b>预期交易</b><strong>小作文 / 配额传闻 / 收储</strong><span>可信度与执行度都低，但会放大期货与股票波动，需用文件验证。</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-node">验证</div>
+        <div class="stage-card">
+          <div class="stage-kicker">2026.12—2027 · 看什么判断真假</div>
+          <h3>四个验证维度：价格、供给、库存、持仓；缺一项都可能是叙事</h3>
+          <div class="metric-grid">
+            <div class="metric"><b>① 价格 / 成本</b><strong>N型致密料 & PS2704</strong><span>现货是否连续站稳成本线；期货升水是否收敛；基差是否修复。</span></div>
+            <div class="metric"><b>② 供给 / 开工</b><strong>产量、开工率、检修</strong><span>能耗强标与价格合规是否带来减产、停产或退出公告。</span></div>
+            <div class="metric"><b>③ 库存</b><strong>厂库 / 行业库存</strong><span>周度库存是否连续去化；高库存下的涨价缺乏持续性。</span></div>
+            <div class="metric"><b>④ 资金 / 持仓</b><strong>PS2704 持仓与净空</strong><span>上涨是空头回补还是多头增仓；前20净空是否持续下降。</span></div>
+          </div>
+          <div class="chip-row"><span class="chip warn">当前阶段：预期先行、现实验证不足</span><span class="chip">12/28 主力收 36,895 元/吨，+5.87%</span><span class="chip">12/28 前20净空 4,805 手，较12/25 -2,469 手</span><span class="chip red">12/25 现货 N型致密料 34,500 元/吨，周 -500</span></div>
+          
+          <div class="market-box">
+            <div class="market-top">
+              <h4>市场验证：期货先动，现货未跟</h4>
+              <p>12月28日 PS2704 收盘 36,895 元/吨（较12月25日收盘 +5.87%），成交 129,823 手，主力持仓 91,005 手（+6,183 手）；前20净空 4,805 手（较12月25日 -2,469 手）。现货 N型致密料 12月25日 34,500 元/吨（周 -500），尚未更新；以该报价估算基差约 -2,395 元/吨、期货升水约6.9%。盘面上涨更多是政策预期交易，需验证现货、库存与开工是否跟上。</p>
+            </div>
+            <div class="market-numbers">
+              <div class="mnum up"><b>36,895</b><span>PS2704 收盘（元/吨）· 12月28日</span></div>
+              <div class="mnum up"><b>91,005</b><span>PS2704 持仓（手）· +6,183</span></div>
+              <div class="mnum down"><b>4,805</b><span>前20净空（手）· -2,469</span></div>
+              <div class="mnum down"><b>34,500</b><span>N型致密料现货（元/吨）· 12月25日 · 周 -500</span></div>
+            </div>
+            <div class="mini-charts">
+              <div class="chart-card"><h5>PS2704 收盘价（元/吨）</h5><svg viewBox="0 0 360 132" role="img" aria-label="PS2704收盘价"><line x1="40" y1="18.0" x2="344" y2="18.0" stroke="#d7e0dc" stroke-width="0.7"/><text x="34" y="21.0" text-anchor="end" class="chart-axis">37,275</text><line x1="40" y1="60.0" x2="344" y2="60.0" stroke="#d7e0dc" stroke-width="0.7"/><text x="34" y="63.0" text-anchor="end" class="chart-axis">35,840</text><line x1="40" y1="102.0" x2="344" y2="102.0" stroke="#d7e0dc" stroke-width="0.7"/><text x="34" y="105.0" text-anchor="end" class="chart-axis">34,405</text><text x="40.0" y="122" text-anchor="middle" class="chart-axis">12月21日</text><text x="161.6" y="122" text-anchor="middle" class="chart-axis">12月23日</text><text x="283.2" y="122" text-anchor="middle" class="chart-axis">12月25日</text><text x="344.0" y="122" text-anchor="middle" class="chart-axis">12月28日</text><polyline points="40.0,86.8 100.8,90.9 161.6,72.3 222.4,83.0 283.2,89.0 344.0,29.1" fill="none" stroke="#b04a3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="40.0" cy="86.8" r="3.2" fill="#b04a3a" stroke="#fff" stroke-width="1.4"/><circle cx="100.8" cy="90.9" r="3.2" fill="#b04a3a" stroke="#fff" stroke-width="1.4"/><circle cx="161.6" cy="72.3" r="3.2" fill="#b04a3a" stroke="#fff" stroke-width="1.4"/><circle cx="222.4" cy="83.0" r="3.2" fill="#b04a3a" stroke="#fff" stroke-width="1.4"/><circle cx="283.2" cy="89.0" r="3.2" fill="#b04a3a" stroke="#fff" stroke-width="1.4"/><circle cx="344.0" cy="29.1" r="3.2" fill="#b04a3a" stroke="#fff" stroke-width="1.4"/><circle cx="344.0" cy="29.1" r="5.2" fill="none" stroke="#b04a3a" stroke-width="1.3" opacity="0.55"/><text x="340.0" y="18.1" text-anchor="end" class="chart-value">36,895</text></svg></div>
+              <div class="chart-card"><h5>PS2704 主力持仓（手）</h5><svg viewBox="0 0 360 132" role="img" aria-label="PS2704持仓量"><line x1="40" y1="18.0" x2="344" y2="18.0" stroke="#d7e0dc" stroke-width="0.7"/><text x="34" y="21.0" text-anchor="end" class="chart-axis">93,609</text><line x1="40" y1="60.0" x2="344" y2="60.0" stroke="#d7e0dc" stroke-width="0.7"/><text x="34" y="63.0" text-anchor="end" class="chart-axis">83,771</text><line x1="40" y1="102.0" x2="344" y2="102.0" stroke="#d7e0dc" stroke-width="0.7"/><text x="34" y="105.0" text-anchor="end" class="chart-axis">73,933</text><text x="40.0" y="122" text-anchor="middle" class="chart-axis">12月21日</text><text x="161.6" y="122" text-anchor="middle" class="chart-axis">12月23日</text><text x="283.2" y="122" text-anchor="middle" class="chart-axis">12月25日</text><text x="344.0" y="122" text-anchor="middle" class="chart-axis">12月28日</text><polyline points="40.0,88.4 100.8,90.9 161.6,71.4 222.4,73.3 283.2,55.5 344.0,29.1" fill="none" stroke="#2f6f68" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="40.0" cy="88.4" r="3.2" fill="#2f6f68" stroke="#fff" stroke-width="1.4"/><circle cx="100.8" cy="90.9" r="3.2" fill="#2f6f68" stroke="#fff" stroke-width="1.4"/><circle cx="161.6" cy="71.4" r="3.2" fill="#2f6f68" stroke="#fff" stroke-width="1.4"/><circle cx="222.4" cy="73.3" r="3.2" fill="#2f6f68" stroke="#fff" stroke-width="1.4"/><circle cx="283.2" cy="55.5" r="3.2" fill="#2f6f68" stroke="#fff" stroke-width="1.4"/><circle cx="344.0" cy="29.1" r="3.2" fill="#2f6f68" stroke="#fff" stroke-width="1.4"/><circle cx="344.0" cy="29.1" r="5.2" fill="none" stroke="#2f6f68" stroke-width="1.3" opacity="0.55"/><text x="340.0" y="18.1" text-anchor="end" class="chart-value">91,005</text></svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-node">终局</div>
+        <div class="stage-card">
+          <div class="stage-kicker">2027→ · 三个可能终局</div>
+          <h3>供给治理决定底部，需求与库存决定反弹高度</h3>
+          <p><strong>如果政策真落地：</strong>能耗、安全、价格合规淘汰落后产能，行业开工与库存下降，价格回到现金成本以上，龙头盈利修复；<strong>如果落地不及预期：</strong>高库存与产能过剩重新主导，价格二次探底，尾部企业被动出清；<strong>如果需求超预期：</strong>消纳改善与装机回升，才能真正打开上行空间。</p>
+          <div class="chip-row"><span class="chip">基准 55%：渐进落地</span><span class="chip warn">加速 20%：供给强收缩</span><span class="chip red">落空 25%：预期回吐</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="policies">
+    <div class="section-head">
+      <div><div class="eyebrow">02 / Timeline</div><h2>全部政策：58条，按五段演化+一个验证期</h2></div>
+      <p>2025年8月—2026年12月，从“行业座谈”走到“价格法初审+强标实施在即”。点击任一卡片查看原文摘要；带“关键信号”的是影响政策方向或市场定价的转折点。</p>
+    </div>
+
+    <div class="section-head" style="margin:14px 0 6px"><div><div class="eyebrow">Key signals</div><h3 style="margin:0">关键信号：先看这几条</h3></div><p>自动从“关键信号”标记中生成；新增政策只要在元数据标 `key=True` 即自动进入，不必改 HTML 框架。</p></div>
+    <div class="rail" id="keyRail" aria-label="关键信号"></div>
+
+    <div class="filter-bar">
+      <div class="filter-top">
+        <div class="search-wrap"><input id="search" type="search" placeholder="搜索：关键词、机构、日期、工具…" aria-label="搜索政策"></div>
+        <label><input type="checkbox" id="keyOnly">仅关键信号</label>
+        <button type="button" class="reset-btn" id="resetFilters">清空筛选</button>
+      </div>
+      <div class="chips" id="categoryChips" aria-label="政策类别"></div>
+      <div class="result-line" id="resultLine"></div>
+    </div>
+    <div class="timeline" id="timeline"></div>
+    <p class="section-note">日期均按原始资料口径展示；“传闻·未证实/部分证实/官方证实”以卡片属性与全文为准。原始 Excel 中的 16 号重复两次，本页按 16A / 16B 区分。</p>
+  </section>
+
+  <section id="rumors">
+    <div class="section-head">
+      <div><div class="eyebrow">03 / Rumor Check</div><h2>小作文：6条传闻，1条官方证实，2条部分证实，3条未证实</h2></div>
+      <p>把“说了什么”与“能证实什么”分开看。每张卡片都可展开原文要点、核实依据与来源。</p>
+    </div>
+    <div class="rumor-grid" id="rumorGrid"></div>
+    <p class="section-note">核实截至 2026年12月28日 21:50（北京时间）。官方证实仅指“事实存在”——例如价格法修正草案确已进入初审——不代表修订已生效或立即影响多晶硅价格。</p>
+  </section>
+
+  <section id="matrix">
+    <div class="section-head">
+      <div><div class="eyebrow">04 / Matrix</div><h2>可信度 × 执行度：哪些是文件，哪些只是预期</h2></div>
+      <p>越靠右，越有公开依据；越靠上，越接近可执行、可检查、有约束力的规则。</p>
+    </div>
+    <div class="matrix-layout">
+      <div>
+        <div class="matrix-box">
+          <h3>小作文评分矩阵</h3>
+          <p>位置=可信度（横轴）/执行度（纵轴）；轻微错开仅为避免重叠。判定阈值 50 为虚线。</p>
+          <div id="matrixChart"></div>
+          <div class="legend"><span><i style="background:#2f7d6a"></i>官方证实</span><span><i style="background:#b9622a"></i>部分证实</span><span><i style="background:#8f775f"></i>未证实</span></div>
+        </div>
+      </div>
+      <div class="matrix-side">
+        <div class="anchor-box">
+          <h3>四个判断锚点</h3>
+          <ul class="anchor-list">
+            <li><b>可执行性比“信号强弱”更重要：</b>看是否有正式文件、标准号、实施日期、监督检查与处罚条款。能耗限额、安全、环保、价格法是硬约束；座谈、倡议、自律更多是软约束。</li>
+            <li><b>可信度与执行度要分开：</b>价格法初审可信度 100，但执行度 35——它进入立法程序，不等于立即压住多晶硅价格；能耗限额强标可信度 100、执行度 80，因为它有明确的强制实施日。</li>
+            <li><b>版本矛盾就是信号：</b>12/24“按省控制”→12/25“按企业维度可跨省”→12/28“省级不可跨区”。未见正式文件之前，应视为传闻版本切换，而不是“政策加码”。</li>
+            <li><b>市场先交易预期，后验证现实：</b>12/28 PS2704 收涨5.87%、持仓增6,183手，但现货 N型致密料仍为34,500元/吨（12/25，周-500）。预期与现实之间仍有基差。</li>
+          </ul>
+        </div>
+        <div class="note-box" style="margin-top:12px">
+          <h3>怎样用这张图</h3>
+          <p style="margin:0 0 6px">把这一个图当“筛选器”，不是“买卖信号”。</p>
+          <ul class="note-list">
+            <li>右上象限：可信且可执行——重点跟踪实施日、抽查与处罚。</li>
+            <li>右下象限：可信但难执行——关注立法/部委推进节奏，不宜把“文件存在”当“供需立刻改变”。</li>
+            <li>左侧：多为传播型预期——可观察其是否带来行情，但仓位与风险控制优先。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenarios">
+    <div class="section-head">
+      <div><div class="eyebrow">05 / Scenarios</div><h2>后续推演：三条路径，盯六个验证点</h2></div>
+      <p>情景不是预测；权重只是研究框架下的相对概率，不是统计概率，也不是投资建议。</p>
+    </div>
+    <div class="scenario-grid">
+      <div class="scenario base">
+        <div class="scenario-head"><span class="scenario-name">基准：渐进落地</span><span class="weight">55%</span></div>
+        <div class="path">规则先落地、供给慢出清，价格先修复后震荡。</div>
+        <ul>
+          <li><b>政策：</b>能耗强标 2027-01-01 实施，价格合规与成本核算继续推进；行业整合以市场化并购为主。</li>
+          <li><b>条件：</b>没有强配额/强收储；龙头减产与检修增加，开工率下降，库存缓慢去化。</li>
+          <li><b>价格：</b>N型致密料与期货逐步回到现金成本上方，但高库存限制反弹高度。</li>
+          <li><b>市场：</b>PS2704 在成本线附近筑底，前20净空高位回落但反复。</li>
+        </ul>
+        <div class="foot">观察：强标实施后开工、库存与现货报价</div>
+      </div>
+      <div class="scenario accelerate">
+        <div class="scenario-head"><span class="scenario-name">加速：供给强收缩</span><span class="weight">20%</span></div>
+        <div class="path">“硬约束+强执行”共振，供需缺口快速出现。</div>
+        <ul>
+          <li><b>政策：</b>强标/价格合规之外，出现正式配额或收储文件，且有资金、期限、惩罚条款。</li>
+          <li><b>条件：</b>企业开工明显下降、库存加速去化；供给收缩快于需求走弱。</li>
+          <li><b>价格：</b>现货快速上涨、基差收敛，期货升水收窄后再度走强。</li>
+          <li><b>市场：</b>空头集中减仓、多头增仓；但若只有空头回补、多头不加仓，反弹难持续。</li>
+        </ul>
+        <div class="foot">观察：是否出现“部委正式文件+执行细则”</div>
+      </div>
+      <div class="scenario miss">
+        <div class="scenario-head"><span class="scenario-name">落空：预期回吐</span><span class="weight">25%</span></div>
+        <div class="path">传闻迟迟无正式文件，高库存与弱需求重新定价。</div>
+        <ul>
+          <li><b>政策：</b>配额、收储、35%产能利用率等均未落地，或落地力度低于预期。</li>
+          <li><b>条件：</b>高库存持续、开工回升，现货报价重新走弱；需求/消纳不及预期。</li>
+          <li><b>价格：</b>N型致密料跌破成本线，PS2704 回吐政策溢价。</li>
+          <li><b>市场：</b>多头离场、前20净空重新扩大，基差走弱。</li>
+        </ul>
+        <div class="foot">观察：传闻证伪、库存累积、持仓结构转弱</div>
+      </div>
+    </div>
+    <p class="scenario-note">以上为研究性情景推演，不构成投资建议或收益承诺；政策以正式文件为准。</p>
+
+    <div class="matrix-layout" style="margin-top:18px">
+      <div class="note-box">
+        <h3>跟踪日历</h3>
+        <div class="calendar-grid">
+          <div class="cal"><div class="cal-date">2026年12月29日</div><div class="cal-text"><b>广期所手续费调整生效：</b>PS2701—PS2712 日内平今仓万分之一；观察成交/持仓是否降温。</div></div>
+          <div class="cal"><div class="cal-date">2027年1月1日</div><div class="cal-text"><b>GB 29447-2026 强制实施：</b>关注未达标产能整改、停产或退出公告；重点看开工率。</div></div>
+          <div class="cal"><div class="cal-date">2027年1月10日</div><div class="cal-text"><b>传闻中的申报/核查窗口：</b>目前无正式文件，仅作传闻跟踪；验证是否落地。</div></div>
+          <div class="cal"><div class="cal-date">持续跟踪</div><div class="cal-text"><b>现货与期货：</b>N型致密料报价、PS2704 基差；每周库存与月度产量/开工。</div></div>
+        </div>
+      </div>
+      <div class="note-box">
+        <h3>六个验证点</h3>
+        <ul class="note-list">
+          <li><b>① 正式文件：</b>是否出现部委/国务院文件、文号、执行期与责任主体。</li>
+          <li><b>② 惩罚条款：</b>是否存在可执行的监督、处罚、问责与跨区约束。</li>
+          <li><b>③ 强标落地：</b>GB 29447-2026 实施后的整改/退出公告与开工率变化。</li>
+          <li><b>④ 库存去化：</b>厂库与行业库存是否连续下降，而非仅期货上涨。</li>
+          <li><b>⑤ 基差修复：</b>现货报价是否跟随期货，N型致密料与 PS2704 价差是否收敛。</li>
+          <li><b>⑥ 持仓结构：</b>上涨是空头回补还是多头增仓；前20净空是持续下降还是重新扩大。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="section-head">
+      <div><div class="eyebrow">06 / Methodology</div><h2>口径、评分与限制</h2></div>
+      <p>让判断可追溯，也让它能被反驳。</p>
+    </div>
+    <div class="matrix-layout">
+      <div class="note-box">
+        <h3>评分方法</h3>
+        <ul class="note-list">
+          <li><b>可信度（0–100）：</b>基于是否有官方文件、文号、官方转载、主流媒体/机构报道及其一致性。</li>
+          <li><b>执行度（0–100）：</b>基于是否有强制实施日、监督检查、处罚条款、资金/期限/责任主体，以及执行层级。</li>
+          <li><b>关键信号：</b>对政策方向或市场定价产生结构性影响的条目，不等同于“执行度高”；新增时在 `html_meta.py` 标 `key=True` 并写一句 `signal`。</li>
+        </ul>
+      </div>
+      <div class="note-box">
+        <h3>限制与免责声明</h3>
+        <ul class="note-list">
+          <li>“小作文”原文来自用户提供材料与公开转述，无法确认其初始作者与完整性；引用仅为研究记录。</li>
+          <li>政策摘要为信息压缩，不替代正式文件；市场报价、库存、持仓等来自公开整理，存在口径差异。</li>
+          <li>本页面为研究性复盘与情景推演，不构成投资建议、收益承诺或政策解读；据此操作风险自担。</li>
+          <li>政策与市场数据可能更新，请以最新官方文件和交易所公告为准。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-row">
+      <div><b>光伏反内卷政策图谱</b> · 截至 2026年12月28日 盘后 · 数据来源：工作簿《多晶硅政策梳理》及公开来源</div>
+      <div>生成时间：<span id="generatedAt">2026年12月28日 21:50</span> · 离线单文件 · 无外部依赖</div>
+    </div>
+    <div style="margin-top:10px">主要来源：中国人大网、国家能源局、工业和信息化部、市场监管总局、国家发展改革委、中国光伏行业协会、广州期货交易所、东方财富研究中心、海证期货及公开媒体/机构转述。工作簿与网页内“传闻”条目均已标注真实性状态。</div>
+  </div>
+</footer>
+<script>const DATA = {"meta":{"generatedAt":"2026年12月28日 21:50","workbook":"多晶硅政策梳理_更新至20261228.xlsx","snapshotDate":"2026年12月28日"},"policies":[{"row":2,"no":"1","date":"2025年8月19日","org":"工信部、中央社工部、发改委、国资委、市场监管总局、能源局（6部门）","title":"六部门联合召开光伏产业座谈会","summary":"学习贯彻习总书记重要指示批示精神，落实党中央、国务院决策部署，进一步规范光伏产业竞争秩序，推动产业高质量发展；多家光伏制造及发电企业、中国光伏行业协会、各地工业和信息化主管部门参会","prod":"光伏全产业链","nature":"政策表态","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","price"],"toolNames":"供给治理 · 价格秩序","cred":98,"exec":55,"key":true,"signal":"供给治理 / 价格秩序","metaAuto":false,"phase":0,"short":"六部门联合召开光伏产业座谈会"},{"row":3,"no":"2","date":"2025年10月17日","org":"主管部门（传）","title":"光伏产能调控新政策（征求意见）","summary":"传将出台产能开工率限制规定，严禁新增产能；多晶硅收储平台传闻出现（后被业内否认），业内估算潜在收储需近千亿资金，方案落地存在较多障碍","prod":"多晶硅","nature":"政策预期","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["supply","rumor"],"toolNames":"供给治理 · 传闻预期","cred":15,"exec":10,"key":false,"signal":"供给治理 / 传闻预期","metaAuto":false,"phase":0,"short":"光伏产能调控新政策（征求意见）"},{"row":4,"no":"3","date":"2025年12月18日","org":"工信部电子信息司（杨旭东）","title":"2025光伏行业年度大会致辞——2026年六项重点工作","summary":"①加强产能调控，市场化法治化手段推动落后产能有序退出；②健全价格监测机制，严打价格违法、虚假营销；③强化创新驱动；④完善标准体系（多晶硅能耗限额等强制国标）；⑤敦促行业加强自律；⑥深化国际合作","prod":"光伏全产业链","nature":"政策规划","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","price","standard","self"],"toolNames":"供给治理 · 价格秩序 · 标准门槛 · 行业自律","cred":92,"exec":45,"key":false,"signal":"供给治理 / 价格秩序 / 标准门槛 / 行业自律","metaAuto":false,"phase":0,"short":"2025光伏行业年度大会致辞——2026年六项重点工作"},{"row":5,"no":"4","date":"2026年1月6日","org":"市场监管总局","title":"反垄断约谈——多晶硅龙头被通报垄断风险","summary":"约谈中国光伏行业协会及通威、协鑫科技、大全能源、新特能源、亚洲硅业（红狮）、东方希望；要求：①不得约定产能、产能利用率、产销量及销售价格；②不得通过出资比例进行市场划分、产量分配、利润分配；③不得就价格、成本、产销量等信息开展沟通协调；被约谈方须于1月20日前提交书面整改措施","prod":"多晶硅","nature":"反垄断执法","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price","supply"],"toolNames":"价格秩序 · 供给治理","cred":98,"exec":78,"key":true,"signal":"反垄断约谈：价格协同红线","metaAuto":false,"phase":1,"short":"反垄断约谈——多晶硅龙头被通报垄断风险"},{"row":6,"no":"5","date":"2026年1月8日","org":"财政部、税务总局","title":"出口退税政策调整公告（财政部 税务总局公告2026年第2号）","summary":"自2026年4月1日起，取消光伏产品增值税出口退税，退税率从9%直接归零；覆盖光伏全产业链249类产品（硅片、电池片、组件、逆变器等）；电池产品分两步退坡：2026年4月1日至12月31日退税率由9%降至6%，2027年1月1日起全面取消","prod":"光伏全产业链（含电池）","nature":"财税政策","cat":"fiscal","catName":"财税贸易","catColor":"#76539c","catBg":"#ede5f5","tools":["fiscal","demand"],"toolNames":"财税贸易 · 需求消纳","cred":100,"exec":95,"key":false,"signal":"财税贸易 / 需求消纳","metaAuto":false,"phase":1,"short":"出口退税政策调整公告（财政部 税务总局公告2026年第2号）"},{"row":7,"no":"6","date":"2026年1月9日","org":"市场监管总局","title":"行业自律被全面叫停","summary":"叫停中国光伏行业协会推动的限价等行业自律工作；四大多晶硅龙头股当日集体下跌（大全-6.1%、协鑫-7.89%、通威-3.83%、新特-8.48%）","prod":"多晶硅","nature":"政策叫停","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price","self"],"toolNames":"价格秩序 · 行业自律","cred":95,"exec":85,"key":false,"signal":"价格秩序 / 行业自律","metaAuto":false,"phase":1,"short":"行业自律被全面叫停"},{"row":8,"no":"7","date":"2026年3月5日","org":"国务院","title":"政府工作报告——深入整治内卷式竞争","summary":"加强反垄断、反不正当竞争，强化公平竞争审查刚性约束；综合运用产能调控、标准引领、价格执法、质量监管等手段，深入整治内卷式竞争，营造良好市场生态；深化要素市场化配置综合改革试点","prod":"光伏全产业链","nature":"最高政策","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","price","standard"],"toolNames":"供给治理 · 价格秩序 · 标准门槛","cred":100,"exec":55,"key":true,"signal":"政府工作报告：整治内卷定调","metaAuto":false,"phase":1,"short":"政府工作报告——深入整治内卷式竞争"},{"row":9,"no":"8","date":"2026年3月（全国两会）","org":"全国人大常委会","title":"刘汉元代表（通威集团）建言","summary":"光伏制造应与能源发展协同，构建以需定产动态平衡机制；推动光伏行业从规模扩张向质量跃升转型","prod":"光伏全产业链","nature":"建言献策","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["demand"],"toolNames":"需求消纳","cred":60,"exec":20,"key":false,"signal":"需求消纳","metaAuto":false,"phase":1,"short":"刘汉元代表（通威集团）建言"},{"row":10,"no":"9","date":"2026年4月1日","org":"财政部、税务总局","title":"光伏产品增值税出口退税正式归零（政策落地）","summary":"2026年第2号公告正式落地，光伏全产业链249类产品增值税出口退税归零，退税率从9%直接降至0%，无例外清单、无过渡期安排；这是2013年以来中国光伏产业首次遭遇出口退税全面取消；业内预期将加速行业出清，头部企业开始涨价通道","prod":"光伏全产业链","nature":"政策落地","cat":"fiscal","catName":"财税贸易","catColor":"#76539c","catBg":"#ede5f5","tools":["fiscal","demand"],"toolNames":"财税贸易 · 需求消纳","cred":100,"exec":100,"key":true,"signal":"退税归零：出口成本抬升","metaAuto":false,"phase":1,"short":"光伏产品增值税出口退税正式归零（政策落地）"},{"row":11,"no":"10","date":"2026年4月10日","org":"工信部","title":"4.10 武汉全国电子信息制造业会议","summary":"1. 核心定调原话（所有官媒统一转载）\n坚持问题导向，认真分析当前产业面临的形势挑战，针对性提出发展路线图，坚决破除光伏行业 “内卷式” 竞争，提升重点产业链供应链韧性与安全水平。中国政府网\n2. 官方配套底层政策逻辑（会议配套部署，无量化数字）\n将光伏产业纳入十五五电子信息制造业规划统筹治理；\n治理方向：严控同质化无序扩产、以市场化法治化方式推动高能耗、低技术落后产能有序退出；\n配套监管手段：收紧行业规范条件、强化能耗国标约束、严查组件功率虚标、规范海外高端设备出口秩序、遏制低于成本低价倾销；\n区域约束口径（产业调研传导口径，官媒侧面印证）：对区域产能利用率长期低于 70% 的地区，从严审批新建光伏制造项目。","prod":"","nature":"","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","standard","price"],"toolNames":"供给治理 · 标准门槛 · 价格秩序","cred":95,"exec":55,"key":false,"signal":"供给治理 / 标准门槛 / 价格秩序","metaAuto":false,"phase":1,"short":"4.10 武汉全国电子信息制造业会议"},{"row":12,"no":"11","date":"2026年4月17日","org":"工信部、发改委、市场监管总局、能源局（4部门）","title":"光伏行业座谈会——反内卷综合治理全面部署","summary":"深入贯彻党中央、国务院关于规范光伏产业竞争秩序的工作部署，深刻认识治理内卷式竞争的重要性和紧迫性；全面推进产能调控、标准引领、创新驱动、价格执法、质量监管、兼并重组、知识产权保护等反内卷综合治理措施；多部门协同配合、形成合力，促进光伏产业高质量发展","prod":"光伏全产业链","nature":"政策座谈","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","price","standard","fiscal"],"toolNames":"供给治理 · 价格秩序 · 标准门槛 · 财税贸易","cred":98,"exec":55,"key":true,"signal":"四部委座谈：反内卷全面部署","metaAuto":false,"phase":1,"short":"光伏行业座谈会——反内卷综合治理全面部署"},{"row":13,"no":"12","date":"2026年4月17日","org":"求实网","title":"“内卷式”竞争：怎么看，怎么办","summary":"“内卷式”竞争是竞争异化形态，指经营主体投入大量资源争夺有限市场，却未带来整体收益增长的恶性竞争，属于市场失灵的阶段性、结构性表现，集中出现在光伏、新能源汽车、平台经济等领域，会挤压企业利润、损害劳动者与消费者权益、抑制创新、拖累产业升级。\n构建多元协同治理体系：\n\n主体 举措\n市场 发挥资源配置决定性作用，提高高耗能、低质产能准入门槛，畅通企业退出/兼并重组通道\n政府 落实《反不正当竞争法》《公平竞争审查条例》，整治低价倾销、算法共谋等行为，破除地方保护\n行业协会 制定最低质量标准、价格公约，搭建产能预警公共平台，填补监管空白\n企业 转向核心技术研发、品牌与服务竞争，摒弃短期逐利逻辑","prod":"光伏、新能源汽车、平台经济等领域","nature":"求实网发布","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["price","supply"],"toolNames":"价格秩序 · 供给治理","cred":95,"exec":35,"key":false,"signal":"价格秩序 / 供给治理","metaAuto":false,"phase":1,"short":"“内卷式”竞争：怎么看，怎么办"},{"row":14,"no":"13","date":"2026年5月25日","org":"工信部","title":"《光伏组件安全要求》和《光伏组件铭牌标识要求》","summary":"为贯彻落实党中央、国务院关于推动光伏产业高质量发展的决策部署，工信部组织制定的《光伏组件安全要求》和《光伏组件铭牌标识要求》两项强制性国家标准正式发布，2027年6月1日起正式实施。提高质量标准，整改虚标功率等","prod":"光伏组件","nature":"政策落地","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","supply"],"toolNames":"标准门槛 · 供给治理","cred":100,"exec":80,"key":false,"signal":"标准门槛 / 供给治理","metaAuto":false,"phase":1,"short":"《光伏组件安全要求》和《光伏组件铭牌标识要求》"},{"row":15,"no":"14","date":"2026年6月2日","org":"市场小作文","title":"光伏协会同企业开会","summary":"6.2日下午光伏协会组织光伏全行业展开一季度产销核查工作会，产销、价格、成本结果将上报至工信部电子司留存备案。（上海会议，光伏企业说明各家销售情况成本情况等，上报工信部）","prod":"多晶硅","nature":"协会会议","cat":"self","catName":"行业自律","catColor":"#92732a","catBg":"#f3ecd8","tools":["self","price"],"toolNames":"行业自律 · 价格秩序","cred":80,"exec":55,"key":false,"signal":"行业自律 / 价格秩序","metaAuto":false,"phase":1,"short":"光伏协会同企业开会"},{"row":16,"no":"15","date":"2026年6月5日","org":"市场监管总局","title":"《中国反垄断执法年度报告（2025）》发布","summary":"避免价格战红线：警惕“低价倾销”和“价格同盟”两个极端。既要避免恶性低价导致反不正当竞争法处罚，也要避免协同涨价触犯反垄断法。","prod":"光伏、新能源汽车、平台经济等领域","nature":"政府报告","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price","self"],"toolNames":"价格秩序 · 行业自律","cred":95,"exec":55,"key":false,"signal":"价格秩序 / 行业自律","metaAuto":false,"phase":1,"short":"《中国反垄断执法年度报告（2025）》发布"},{"row":17,"no":"16A","date":"2026年6月9日","org":"光伏协会","title":"平台公司后续如何进行","summary":"网传协会和律所共同商讨平台公司的后续运营，如何规避垄断风险","prod":"光伏","nature":"","cat":"self","catName":"行业自律","catColor":"#92732a","catBg":"#f3ecd8","tools":["self","price"],"toolNames":"行业自律 · 价格秩序","cred":40,"exec":25,"key":false,"signal":"行业自律 / 价格秩序","metaAuto":false,"phase":1,"short":"平台公司后续如何进行"},{"row":18,"no":"16B","date":"2026年6月10日","org":"光伏协会","title":"关于中国光伏行业协会《晶体硅光伏组件发电性能测试和评价方法》等6项团体标准（征求意见稿）征求意见的通知","summary":"","prod":"","nature":"","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","self"],"toolNames":"标准门槛 · 行业自律","cred":90,"exec":40,"key":false,"signal":"标准门槛 / 行业自律","metaAuto":false,"phase":1,"short":"关于中国光伏行业协会《晶体硅光伏组件发电性能测试和评价方法》等6项团体标准（征求意见稿）征求意见的通知"},{"row":19,"no":"17","date":"2026年6月12日","org":"国家标准化管理委员会提出","title":"《晶体硅光伏组件和逆变器能效限定值及能效等级》","summary":"当前进度（2026年6月16日）\n2025年9月11日 发布征求意见稿（全网唯一完整技术文本来源）\n2026年6月进入正在批准终审环节，即将正式发布\n实施规则：发布之日起 6 个月后强制实施\n核心定位：行业 “反内卷、淘汰低效产能” 核心政策工具，3 级能效 = 法定市场准入底线，低于 3 级禁止生产、出厂、销售、招投标、并网。\n据SMM统计，行业光伏组件年产能已达到1000GW以上，通过５月数据判断5月光伏组件产量为36.36GW，开工率仅为35％左右，代表当前国内开工维持低位，且SMM测算国内当前有近40％左右的产能处于长期停工的状态，且基本已前期落后产能为主。理性分析来看，倘若如市场流传内容所说将退出30％左右的产能，但将低于3级能效指标的组件产能退出之后，预计也主要是停工产能，市场实际供应情况影响也较小，也很难改善。","prod":"","nature":"","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","supply"],"toolNames":"标准门槛 · 供给治理","cred":95,"exec":70,"key":false,"signal":"标准门槛 / 供给治理","metaAuto":false,"phase":1,"short":"《晶体硅光伏组件和逆变器能效限定值及能效等级》"},{"row":20,"no":"18","date":"2026年6月13日","org":"央广新能源","title":"标本兼治，划界稳价","summary":"五、落地路径：设定价格区间+产能调控+合规监管协同破局\n\n（一）划定核心原料指导价格区间\n\n立足行业完全生产成本、合理利润空间与出口定价安全底线，对标煤电区间调控模式，对光伏、储能核心原料设立常态化价格区间。\n\n1.多晶硅：设置4.5万元／吨价格下限，覆盖行业主流企业完全生产成本，杜绝深度亏损与低价倾销出口；设置7.5万元／吨价格上限，保障硅片、组件中下游制造环节合理利润，稳定国内装机规模，筑牢出口产品定价安全底座。\n\n2.碳酸锂：设置8万元／吨价格下限，全面覆盖矿石提锂、盐湖提锂主流开采成本，防止上游大面积减产停产、引发供给短缺与价格暴涨；设置15万元／吨价格上限，保障锂电池、储能、新能源整车企业盈利空间，稳定产业发展节奏与全球出口竞争力。","prod":"多晶硅","nature":"所谓“专家”推文","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["price","supply","rumor"],"toolNames":"价格秩序 · 供给治理 · 传闻预期","cred":20,"exec":10,"key":false,"signal":"价格秩序 / 供给治理 / 传闻预期","metaAuto":false,"phase":2,"short":"标本兼治，划界稳价"},{"row":21,"no":"19","date":"2026年6月15日","org":"小作文，协会","title":"协会和不良资产管理公司讨论光伏收储情况","summary":"后续传7月协会出成本模型，不会一刀切","prod":"","nature":"","cat":"self","catName":"行业自律","catColor":"#92732a","catBg":"#f3ecd8","tools":["self","supply"],"toolNames":"行业自律 · 供给治理","cred":45,"exec":20,"key":false,"signal":"行业自律 / 供给治理","metaAuto":false,"phase":2,"short":"协会和不良资产管理公司讨论光伏收储情况"},{"row":22,"no":"20","date":"2026年7月27日","org":"CPIA协会","title":"《光伏行业成本核算模型通则》发布","summary":"有了统一的\"成本尺子\"，硅料-硅片-电池-组件全链条成本计算标准化","prod":"光伏全产业链","nature":"","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price","self"],"toolNames":"价格秩序 · 行业自律","cred":85,"exec":65,"key":true,"signal":"价格合规指引：成本与合规","metaAuto":false,"phase":2,"short":"《光伏行业成本核算模型通则》发布"},{"row":23,"no":"21","date":"2026年7月30日","org":"工信部","title":"工信部座谈会，能耗会议","summary":"解读三项强制国标（能耗/能效），划定准入红线，工业和信息化部电子信息司7月30日组织召开光伏行业座谈会，围绕近期发布的《光伏组件安全要求》《光伏组件铭牌标识要求》《晶体硅光伏组件和逆变器能效限定值及能效等级》等三项强制性国家标准开展集中答疑，回应行业关切，部署下一步重点工作。","prod":"光伏全产业链，重点多晶硅能耗","nature":"","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","supply"],"toolNames":"标准门槛 · 供给治理","cred":95,"exec":55,"key":false,"signal":"标准门槛 / 供给治理","metaAuto":false,"phase":2,"short":"工信部座谈会，能耗会议"},{"row":24,"no":"22","date":"2026年7月31日","org":"市场监管总局","title":"市场监管总局价格合规指导","summary":"一、活动基础信息\n举办时间：2026年7月31日 18:00\n举办地点：江苏省盐城市\n主办单位：国家市场监督管理总局\n参会主体：发改委、工信部、商务部相关司局；苏浙皖新疆多地市监部门；中国光伏行业协会；27 家光伏企业代表\n政策背景：落实国家整治行业 “内卷式” 竞争部署，推动光伏产业高质量发展\n二、核心工作目标\n引导光伏行业摆脱单纯低价竞争，实现从 “拼价格” 向 “拼质量” 转型，整治恶性低价、低价倾销乱象，规范市场价格秩序。\n三、各方主体合规要求\n1. 光伏企业\n强化成本核算，搭建内部价格合规管理制度，全面自查自纠；\n树立理性竞争、合规经营意识，主动抵制恶性低价竞争；\n头部企业发挥示范带头作用，规范自身定价与市场竞争行为。\n2. 行业协会（中国光伏行业协会）\n依法开展行业自律，宣贯《光伏行业成本核算模型通则》标准，提前防范、制止企业低价倾销等价格违法活动。\n四、监管实施方式与处置规则\n柔性监管手段：以提醒敦促、合规约谈、行政指导为主，衔接企业成本核算与价格执法；\n刚性处罚措施：针对行业反响大、严重扰乱市场秩序，经提醒约谈拒不整改的市场主体，依法从严查处。","prod":"光伏全产业链","nature":"","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price","self"],"toolNames":"价格秩序 · 行业自律","cred":95,"exec":60,"key":false,"signal":"价格秩序 / 行业自律","metaAuto":false,"phase":2,"short":"市场监管总局价格合规指导"},{"row":25,"no":"23","date":"2026年8月6日","org":"公众号","title":"八大硅料巨头签反内卷倡议书","summary":"行业自律，承诺不得低于成本价销售，互相监督举报","prod":"多晶硅","nature":"","cat":"self","catName":"行业自律","catColor":"#92732a","catBg":"#f3ecd8","tools":["self","price"],"toolNames":"行业自律 · 价格秩序","cred":85,"exec":50,"key":false,"signal":"行业自律 / 价格秩序","metaAuto":false,"phase":2,"short":"八大硅料巨头签反内卷倡议书"},{"row":26,"no":"24","date":"2026年8月21日","org":"中国有色金属工业协会硅业分会","title":"硅料连续三周暂停报价后首现少量成交","summary":"时隔三周恢复报价，N型复投料参考区间4.0万—4.2万元/吨，部分企业试探报至4.3万元/吨；硅片183N均价周涨约40%。【来源：硅业分会周报/财联社；置信度：中高】","prod":"多晶硅、硅片","nature":"协会数据/市场信号","cat":"market","catName":"市场与交易","catColor":"#4d7a55","catBg":"#e5efe3","tools":["market","supply"],"toolNames":"市场与交易 · 供给治理","cred":80,"exec":65,"key":false,"signal":"市场与交易 / 供给治理","metaAuto":false,"phase":2,"short":"硅料连续三周暂停报价后首现少量成交"},{"row":27,"no":"25","date":"2026年9月3日","org":"国家发展改革委、市场监管总局","title":"《关于重要工业品低价无序竞争成本核算有关事项的通知》（发改价格〔2026〕1303号）","summary":"成本核算以经营者个别成本为基础，无法核算时参考行业平均成本并考虑下浮；产能利用率大幅低于行业平均的须考虑其影响；行业平均成本由行业协会测算、可分区域。虽未点名光伏但直指低价竞争，为“低于成本价销售”执法提供标尺。【来源：国家发改委官网原文；置信度：高】","prod":"重要工业品（含光伏）","nature":"政策文件","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price","supply"],"toolNames":"价格秩序 · 供给治理","cred":100,"exec":85,"key":true,"signal":"成本核算：约束低价竞争","metaAuto":false,"phase":2,"short":"《关于重要工业品低价无序竞争成本核算有关事项的通知》（发改价格〔2026〕1303号）"},{"row":28,"no":"26","date":"2026年9月20日","org":"市场监管总局（国新办发布会）","title":"“十五五”市场监管：加快修订价格法、构建“1+1+N”低价倾销规制体系","summary":"副局长束为表示将加快修订价格法、研究修订《制止低价倾销行为的规定》、指导行业协会制定成本测算标准；截至8月底全国查办劣质低价违法案件2.9万件。【来源：中新网/新华财经；置信度：高】","prod":"全行业（含光伏）","nature":"监管表态","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price"],"toolNames":"价格秩序","cred":95,"exec":50,"key":false,"signal":"价格秩序","metaAuto":false,"phase":2,"short":"“十五五”市场监管：加快修订价格法、构建“1+1+N”低价倾销规制体系"},{"row":29,"no":"27","date":"2026年9月23日","org":"中国有色金属工业协会硅业分会","title":"时隔近两月恢复多晶硅周度成交价披露","summary":"N型复投料、N型颗粒硅成交均价双双站上4万元/吨，较7月底上涨约1万元/吨。【来源：硅业分会周报；置信度：中高】","prod":"多晶硅","nature":"协会数据/市场信号","cat":"market","catName":"市场与交易","catColor":"#4d7a55","catBg":"#e5efe3","tools":["market","supply"],"toolNames":"市场与交易 · 供给治理","cred":80,"exec":65,"key":false,"signal":"市场与交易 / 供给治理","metaAuto":false,"phase":2,"short":"时隔近两月恢复多晶硅周度成交价披露"},{"row":30,"no":"28","date":"2026年10月11日","org":"通威、协鑫等8家硅料企业","title":"杭州第三次闭门会：明确硅料及组件价格底线","summary":"硅料（含西门子法及颗粒硅）平均成本含税价及售价不低于4.3万元/吨；BC组件≥0.86元/W、TOPCon组件≥0.79元/W；出口及招投标同受约束；建立相互监督举报机制；形成产能限制落地计划、按市场需求自主压产。【来源：新华财经/财联社；置信度：高】","prod":"多晶硅、组件","nature":"企业自律","cat":"self","catName":"行业自律","catColor":"#92732a","catBg":"#f3ecd8","tools":["self","price","supply"],"toolNames":"行业自律 · 价格秩序 · 供给治理","cred":75,"exec":45,"key":false,"signal":"行业自律 / 价格秩序 / 供给治理","metaAuto":false,"phase":2,"short":"杭州第三次闭门会：明确硅料及组件价格底线"},{"row":31,"no":"29","date":"2026年10月14日","org":"中国光伏行业协会（CPIA）","title":"“节能降碳服务进企业”暨光伏国标解读培训会","summary":"工信部电子司、国资委规划发展局、国家能源局新能源司出席；执行秘书长刘译阳提出以《光伏行业成本核算模型通则》规范成本核算、把合理成本作为定价红线。【来源：CPIA/媒体；置信度：中】","prod":"光伏全产业链","nature":"协会活动","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","self"],"toolNames":"标准门槛 · 行业自律","cred":90,"exec":50,"key":false,"signal":"标准门槛 / 行业自律","metaAuto":false,"phase":3,"short":"“节能降碳服务进企业”暨光伏国标解读培训会"},{"row":32,"no":"30","date":"2026年10月16日","org":"工业和信息化部电子信息司","title":"《光伏制造行业规范条件（2026年本）》及管理办法公开征求意见（11月15日截止）","summary":"删除多晶硅片、多晶及P型电池组件条目，晶硅路线全面转N型；TOPCon/HJT/xBC电池效率门槛提高；多晶硅新建项目综合电耗三氯氢硅法37、硅烷流化床15千瓦时/千克，水耗低于30立方米/吨；最低资本金30%、研发投入不低于3%且不低于2000万元；首次将行业自律结果作为入围参考、严禁恶意拖欠货款。【来源：工信部官网原文/人民日报；置信度：高】","prod":"光伏全产业链","nature":"政策征求意见","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","supply"],"toolNames":"标准门槛 · 供给治理","cred":95,"exec":45,"key":false,"signal":"标准门槛 / 供给治理","metaAuto":false,"phase":3,"short":"《光伏制造行业规范条件（2026年本）》及管理办法公开征求意见（11月15日截止）"},{"row":33,"no":"31","date":"2026年10月16日","org":"商务部、科技部（2026年第48号公告）","title":"修订《中国禁止出口限制出口技术目录》公开征求意见","summary":"拟增列AI、生物医药、光伏三领域40项技术，其中光伏12项：禁止出口5项（不低于25万吨/年冷氢化流化床、不低于2万吨/年硅烷流化床、不超过70μm硅片制备、边缘钝化、钙钛矿/叠层电池技术），限制出口7项（不低于3万吨/年多晶硅工程、单台还原炉不低于800吨/年、单晶硅棒拉制加工、超薄大尺寸硅片、TOPCon/xBC、HJT）。【来源：21世纪经济报道/中信证券研报；置信度：中高】","prod":"多晶硅、硅片、电池","nature":"政策征求意见","cat":"fiscal","catName":"财税贸易","catColor":"#76539c","catBg":"#ede5f5","tools":["fiscal","supply"],"toolNames":"财税贸易 · 供给治理","cred":95,"exec":45,"key":false,"signal":"财税贸易 / 供给治理","metaAuto":false,"phase":3,"short":"修订《中国禁止出口限制出口技术目录》公开征求意见"},{"row":34,"no":"32","date":"2026年10月28日","org":"全国太阳光伏能源系统标准化技术委员会（SAC/TC90）","title":"盐城技术标准会议：标准应用实施推广组成立、首批强标认证证书颁发","summary":"8家终端发电央国企共同启动推广组；颁发基于GB 47739-2026安全、GB 47740-2026铭牌的首批强制性国标认证证书，涉隆基、天合、晶科、晶澳、通威等11家；引入见证监督机制，打通“标准—检测—认证—采信”链条。【来源：中国电子技术标准化研究院官网；置信度：高】","prod":"光伏组件","nature":"标准实施","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","market"],"toolNames":"标准门槛 · 市场与交易","cred":100,"exec":75,"key":false,"signal":"标准门槛 / 市场与交易","metaAuto":false,"phase":3,"short":"盐城技术标准会议：标准应用实施推广组成立、首批强标认证证书颁发"},{"row":35,"no":"33","date":"2026年11月10日","org":"工业和信息化部","title":"《光伏产品分级分类 第1部分：光伏组件》（SJ/T 12352—2026）发布，2027年5月1日实施","summary":"我国首个按应用场景对组件分级分类的行业标准，“气候+场景+性能”三位一体，划分7类气候区，针对沙戈荒/海上/建筑光伏加严试验，设13项二级指标、四级效率阶梯；定位“强标筑底线、分级拉高线”。【来源：中化新网/工标网/中国工信新闻网；置信度：高】","prod":"光伏组件","nature":"行业标准","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","market"],"toolNames":"标准门槛 · 市场与交易","cred":100,"exec":80,"key":true,"signal":"能耗强标：2027年1月实施","metaAuto":false,"phase":3,"short":"《光伏产品分级分类 第1部分：光伏组件》（SJ/T 12352—2026）发布，2027年5月1日实施"},{"row":36,"no":"34","date":"2026年11月27日","org":"国家能源局综合司","title":"《光伏发电利用率统计监测管理办法（公开征求意见稿）》","summary":"修订2021年办法，适用范围扩至含分布式全部光伏场站；确立“可用发电量”口径，利用率=（可用发电量−系统原因受限电量）/可用发电量，仅系统原因计入扣减，区分场站运维与电网消纳责任。【来源：国家能源局官网原文；置信度：高】","prod":"光伏发电","nature":"政策征求意见","cat":"demand","catName":"需求消纳","catColor":"#2f6f9f","catBg":"#e1edf6","tools":["demand"],"toolNames":"需求消纳","cred":95,"exec":40,"key":false,"signal":"需求消纳","metaAuto":false,"phase":3,"short":"《光伏发电利用率统计监测管理办法（公开征求意见稿）》"},{"row":37,"no":"35","date":"2026年11月27日（12月8日见报）","org":"国务院国资委","title":"中央企业专业化整合推进会：产能过剩板块“坚决合并精简”","summary":"对业务重叠、产能过剩、低价竞争板块坚决合并精简，摒弃“大吃小”、防止“救助型”并购；光伏主产业链前三季度22家公司中19家亏损、合计净亏约314亿元。【来源：第一财经/经济日报；置信度：高】","prod":"光伏全产业链","nature":"监管定调","cat":"supply","catName":"供给治理","catColor":"#b9622a","catBg":"#f8e7d7","tools":["supply"],"toolNames":"供给治理","cred":95,"exec":55,"key":false,"signal":"供给治理","metaAuto":false,"phase":4,"short":"中央企业专业化整合推进会：产能过剩板块“坚决合并精简”"},{"row":38,"no":"36","date":"2026年11月19—30日","org":"市场传闻（赶碳号等）","title":"“硅料收储2.0”方案传闻","summary":"传厦门国资（指向厦门建发）以贸易商身份牵头按市价收储约30万吨（约需资金100亿元），沿用2025年注册的光和谦成平台；至少11家企业合计约300万吨产能、至今未全部签字、无目标价；无官方文件或公告确认，与此前反垄断约谈红线存在冲突，合规风险突出。【来源：赶碳号/新浪财经/同花顺；置信度：低（传闻，未官方证实）】","prod":"多晶硅","nature":"传闻（未证实）","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":10,"exec":8,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"“硅料收储2.0”方案传闻"},{"row":39,"no":"37","date":"2026年12月9—10日","org":"中央经济工作会议","title":"会议部署：深入整治“内卷式”竞争","summary":"提出深入整治“内卷式”竞争、坚持优质优价、强化优胜劣汰，有效解决大企业拖欠中小企业账款问题；坚持双碳引领、加快新型能源体系建设。多家权威媒体交叉确认会议12月9—10日在北京举行。【来源：新华社/人民网/经济日报；置信度：高】","prod":"全行业（含光伏）","nature":"顶层政策定调","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","price"],"toolNames":"供给治理 · 价格秩序","cred":100,"exec":60,"key":true,"signal":"中央经济工作会议：统一大市场","metaAuto":false,"phase":4,"short":"会议部署：深入整治“内卷式”竞争"},{"row":40,"no":"38","date":"2026年12月9日","org":"中国光伏行业协会（CPIA）","title":"2026年企业家座谈会（第三届理事会扩大会议，宜宾）","summary":"围绕反内卷、存量产线技改与退出、产能有序出清、价格传导机制、光储融合讨论；形成共识：守住法律底线和成本底线、强化自律、推动兼并重组和落后产能出清，竞争重心从拼价格转向拼技术/质量/场景。【来源：CPIA官网；置信度：高】","prod":"光伏全产业链","nature":"协会会议","cat":"self","catName":"行业自律","catColor":"#92732a","catBg":"#f3ecd8","tools":["self","supply","price"],"toolNames":"行业自律 · 供给治理 · 价格秩序","cred":95,"exec":50,"key":false,"signal":"行业自律 / 供给治理 / 价格秩序","metaAuto":false,"phase":4,"short":"2026年企业家座谈会（第三届理事会扩大会议，宜宾）"},{"row":41,"no":"39","date":"2026年12月10日","org":"中国光伏行业协会、中国电子技术标准化研究院","title":"2026光伏行业年度大会：光伏组件质量提升工作正式启动","summary":"10家企业（晶科、隆基、天合、晶澳、通威、爱旭、正泰、协鑫集成、TCL中环子公司、高景）与7家第三方机构发起；机制为“企业自愿申请—第三方见证认证—不定期抽查核查”，结果向社会公布，下一步向招投标、金融授信延伸。协会披露2026年全行业已有20GW电池、50GW组件被并购。【来源：财联社/CPIA；置信度：高】","prod":"光伏组件","nature":"协会行动","cat":"standard","catName":"标准门槛","catColor":"#2f7d6a","catBg":"#e0f0eb","tools":["standard","self"],"toolNames":"标准门槛 · 行业自律","cred":95,"exec":55,"key":false,"signal":"标准门槛 / 行业自律","metaAuto":false,"phase":4,"short":"2026光伏行业年度大会：光伏组件质量提升工作正式启动"},{"row":42,"no":"40","date":"2026年12月10日","org":"工信部电子信息司、国家能源局","title":"2026光伏行业年度大会政策定调","summary":"工信部：持续加强产能调控、强化标准引领和质量监管，坚决杜绝功率虚标、扭转劣质低价竞争，推进强标立项；能源局：谋划新能源高质量发展一揽子政策、加快《可再生能源法》修订、12月1日已就利用率监测办法征求意见。【来源：证券时报/财联社/经济日报；置信度：高】","prod":"光伏全产业链","nature":"监管定调","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","price","standard"],"toolNames":"供给治理 · 价格秩序 · 标准门槛","cred":95,"exec":55,"key":false,"signal":"供给治理 / 价格秩序 / 标准门槛","metaAuto":false,"phase":4,"short":"2026光伏行业年度大会政策定调"},{"row":43,"no":"41","date":"2026年12月16日","org":"包头市工信局 / 市场传闻","title":"多晶硅企业情况对接会与“35%产能上限”传闻","summary":"财联社从权威信源确认包头市工信局召开对接会，但对是否涉及产量指标分配表示不知情；市场传“各省产能上限35%、闲置两年以上关停、年度指标不可转让”，Mysteel核实会议通知为真、配额细节未证实；工信部12月10日官方口径仍是“综合运用市场化、法治化手段做好产能调控”，未提产量指标，传闻可信度存疑。当日多晶硅期货主力盘中涨超7%。【来源：财联社/证券时报/Mysteel；置信度：中（会议真、配额未证实）】","prod":"多晶硅","nature":"传闻（部分证实）","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":45,"exec":15,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"多晶硅企业情况对接会与“35%产能上限”传闻"},{"row":44,"no":"42","date":"2026年12月20日前后（流传时间，待核实）","org":"市场传闻／小作文（非官方）","title":"【传】工信部主导硅料供给侧改革：按省下达年度产量配额约106万吨","summary":"【小作文核心内容】传以优化有效产能方式向各省下达硅料产量配额，总额约106万吨。分省大致传为：内蒙古约33万吨、新疆约28万吨、青海16万吨、四川14万吨、云南9万吨、江苏5万吨，江西及其他省份另有分布；以上分省数字未找到权威公开来源，仅见小作文，待核实。传配额属地化、不可转让；未按能耗标准分配，部分能耗不达标企业也获配额（传有硅企获2万吨，企业名和数字待核实）；方案仅针对多晶硅（硅料），未提及硅片、电池片、组件；传政策在会议当周落地、下周各董事长将进京敲定确认。【核实】截至2026年12月22日公开检索，未见工信部等官方正式文件；期货日报12月21日报道中国信期货分析师称，该消息仍为市场传闻、尚无官方消息；混沌天成研究12月22日早评也以“传”转述106万吨、不可转让、部分能耗不达标企业获配额、下周董事长进京确认等，属同一市场消息的机构转述，不是官方确认。【来源：用户提供的小作文；期货日报/东方财富2026年12月21日；混沌天成研究/同花顺2026年12月22日；置信度：低（仅传闻级公开转述）】【12月23日更新】新传新疆六家企业配额合计约31.5–32.5万吨，与本文传的‘新疆约28万吨’不一致，见序号45；两版均未证实。","prod":"多晶硅（硅料）","nature":"小作文·未证实","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":15,"exec":8,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"【传】工信部主导硅料供给侧改革：按省下达年度产量配额约106万吨"},{"row":45,"no":"43","date":"2026年12月20日前后（流传时间，待核实）","org":"同一小作文的作者测算／观点（非政策事实）","title":"【小作文附带判断】106万吨配额对供需影响、历史政策反馈及后续关键（能耗标准、组件端）","summary":"以下均为小作文作者的测算、历史叙述或观点，不是官方政策，也未提供原始数据，不能当已经证实的事实。①供需：传当前年需求约100万吨出头，106万吨配额大致对应供需平衡；库存约60万吨，若2027年仍按100多万吨配额，去库幅度有限，单靠配额难成价格核心催化。②历史反馈：传过去价格低于3万元/吨时往往出政策，初期有作用，但1–2个月后因库存和供需失衡，部分企业可能不守规则报低价；一体化企业可能通过低硅片/电池片价格出货，硅料从4万元/吨下探3.7万元/吨；口头警告后跟随，2026年11月再破3万元/吨至2.9万多元/吨；3.3万–3.5万元/吨全线亏损，4万元/吨左右可能更符合政策。③效果：传政策令期货主力从不到3万元/吨涨至3.6万元/吨；若没有辅助措施仍难改2027年供需，高库存下后续仍可能跌。④后续：若把能耗标准嵌入配额，配额由106万吨降至70万吨、去库约30万吨，作用更大；最核心仍是组件端政策，需观察其何时见效并向上游传导形成闭环。【核实：上述数字/因果/情景均未独立证实，仅作小作文观点留档；方向性参考：同期公开报道亦提示高库存、弱现实与政策预期差风险。来源：用户提供小作文；置信度：低（观点级）】","prod":"多晶硅、光伏全产业链（观点）","nature":"小作文观点·未证实","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":10,"exec":5,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"【小作文附带判断】106万吨配额对供需影响、历史政策反馈及后续关键（能耗标准、组件端）"},{"row":46,"no":"44","date":"2026年12月23日传（会议指12月24日周四14:00–16:00）","org":"市场传闻／小作文（协会名称未注明、非官方）","title":"【传】协会将于周四下午召开线上会议，讨论多晶硅配额，或涉及收储／去库存","summary":"【12月23日收到的小作文】传“周四下午2点–4点协会组织开线上会议，主要讨论这次配额，应该还会讨论收库存”。按收到日期推算“周四”指2026年12月24日；小作文未注明是哪个协会、会议通知原文、参会范围及是否形成决议。【核实】截至2026年12月23日中午公开检索，未找到协会官网/官微报名或会议通知、议程、正式通稿证实本次会议及其议题；此前公开报道（金十期货/Mysteel 2026年12月21日）提到行业自律协调会议传出部分主体推动原料收储方案、多数企业对年内落地效果观望，但那是收储传闻背景，不能证明本次会议必谈收储或会通过方案。【状态】只记传闻，继续核实主办方、会议级别、正式议程、是否形成决议；不能把‘开会讨论’写成政策已落地。来源：用户转述；置信度：低（未证实）。","prod":"多晶硅","nature":"传闻·未证实","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply","self"],"toolNames":"传闻预期 · 供给治理 · 行业自律","cred":25,"exec":10,"key":false,"signal":"传闻预期 / 供给治理 / 行业自律","metaAuto":false,"phase":4,"short":"【传】协会将于周四下午召开线上会议，讨论多晶硅配额，或涉及收储／去库存"},{"row":47,"no":"45","date":"2026年12月23日传（归属年度／单位待核实）","org":"市场传闻／小作文（新疆企业配额明细）","title":"【传】新疆六家多晶硅企业配额：晶诺3、大全3.5、新特8、戈恩斯3–4、希望10、其亚4","summary":"【12月23日小作文原文】“新疆配额情况：晶诺3，大全3.5，新特8，戈恩斯3–4，希望10，其亚4。”原话未写单位、年份、品种口径或数据出处；按多晶硅行业惯例推测单位可能为万吨／年，但未证实，不能直接入模型。【算术核对】若按原文数字且单位为万吨：确定项3＋3.5＋8＋10＋4＝28.5；加戈恩斯3–4后合计约31.5–32.5万吨（取中值3.5约32万吨）。与12月20日前后小作文传的“新疆约28万吨”不一致，多出约3.5–4.5万吨；可能是新版调整、同比口径不同、数字为约数或传抄误差，也可能只是小作文失真，需拿到正式文件或至少两个独立来源核对。另：上一轮列出的内蒙33＋新疆28＋青海16＋四川14＋云南9＋江苏5已合计105万吨，尚未算江西及其他就接近传的总额106万吨，也说明分省数字更像约数，不能当精确配额表。【核实】截至2026年12月23日中午公开检索，未找到政府或协会文件、主流媒体/机构报告披露这六家企业的完整数字。此前公开报道仅称新疆分配方案传闻已落地、企业年度配额明确，但Mysteel等表示具体企业配额暂未公布，官方未确认；因此只能标小作文，不能凭名单精确推供需。来源：用户转述；置信度：低（未证实）。","prod":"多晶硅","nature":"小作文·未证实","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":10,"exec":5,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"【传】新疆六家多晶硅企业配额：晶诺3、大全3.5、新特8、戈恩斯3–4、希望10、其亚4"},{"row":48,"no":"46","date":"2026年12月21日","org":"国家能源局","title":"《中华人民共和国电力法（修订草案征求意见稿）》公开征求意见","summary":"就电力法修订草案征求意见，意见期2026年12月21日至2027年1月20日。草案拟在国家法律层面明确新型经营主体法律地位，将分布式风电/光伏、新型储能、虚拟电厂、微电网等纳入；加强配电网建设、支持绿电直连等。属法律修订草案征求意见，尚未生效，对光伏发电与消纳构成中长期制度利好。【来源：国家能源局官网原文；置信度：高】","prod":"光伏发电、新型电力系统","nature":"法律修订·征求意见","cat":"demand","catName":"需求消纳","catColor":"#2f6f9f","catBg":"#e1edf6","tools":["demand"],"toolNames":"需求消纳","cred":95,"exec":40,"key":false,"signal":"需求消纳","metaAuto":false,"phase":4,"short":"《中华人民共和国电力法（修订草案征求意见稿）》公开征求意见"},{"row":49,"no":"47","date":"2026年12月24—26日（各机构日期口径不一）","org":"市场机构转述／中国光伏行业协会（未获证实）","title":"协会组织多晶硅控产线上会议（会议召开与议题未获官方确认）","summary":"中泰期货（12月24日）称协会于12月24日召开控产线上会议；国贸期货（12月25日）称12月25日召开；OFweek（12月28日）称12月26日协会再议配额。三处日期不一致，协会官网无通知、通稿或纪要。市场预期涉及控产、配额或收储，但参会范围、议题及是否形成决议均未证实。【来源：中泰期货/国贸期货/OFweek；置信度：中低（召开部分证实、内容未证实）】","prod":"多晶硅","nature":"协会会议·待证实","cat":"self","catName":"行业自律","catColor":"#92732a","catBg":"#f3ecd8","tools":["self","supply","rumor"],"toolNames":"行业自律 · 供给治理 · 传闻预期","cred":30,"exec":15,"key":false,"signal":"行业自律 / 供给治理 / 传闻预期","metaAuto":false,"phase":4,"short":"协会组织多晶硅控产线上会议（会议召开与议题未获官方确认）"},{"row":50,"no":"48","date":"2026年12月25—26日","org":"工业和信息化部（全国工业和信息化工作会议）","title":"全国工业和信息化工作会议：2027年综合整治无序非理性竞争，做好光伏、锂电池等产能调控","summary":"会议在北京召开，部署2027年十方面重点工作。第九项“加强和改进行业治理”明确：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控；完善标准体系，增强政策实施效果。属部委年度工作定调；通稿未提及35%上限、具体配额数字、企业名单、执行时间表或价格目标，具体文件待落地。【来源：工业和信息化部官网（地方通信管理局转载）；置信度：高】","prod":"光伏全产业链、多晶硅、锂电池","nature":"部委会议定调","cat":"top","catName":"顶层定调","catColor":"#324c63","catBg":"#e7edf2","tools":["supply","standard"],"toolNames":"供给治理 · 标准门槛","cred":100,"exec":60,"key":true,"signal":"工信会议：2027年产能调控","metaAuto":false,"phase":4,"short":"全国工业和信息化工作会议：2027年综合整治无序非理性竞争，做好光伏、锂电池等产能调控"},{"row":51,"no":"49","date":"2026年12月25日（公告）；2026年12月29日交易时起（生效）","org":"广州期货交易所","title":"广期所公告〔2026〕84号：调整多晶硅期货相关合约交易手续费标准","summary":"自2026年12月29日交易时起，PS2701至PS2712共12个多晶硅期货合约日内平今仓交易手续费标准调整为成交金额的万分之一。12月25日公告、12月29日生效，12月28日行情尚未受该规则正式实施影响；主要影响日内平今仓交易成本与短线成交节奏，对趋势性持仓成本影响有限。【来源：广州期货交易所官网原文；置信度：高】","prod":"多晶硅","nature":"交易所规则","cat":"market","catName":"市场与交易","catColor":"#4d7a55","catBg":"#e5efe3","tools":["market","price"],"toolNames":"市场与交易 · 价格秩序","cred":100,"exec":90,"key":false,"signal":"市场与交易 / 价格秩序","metaAuto":false,"phase":4,"short":"广期所公告〔2026〕84号：调整多晶硅期货相关合约交易手续费标准"},{"row":52,"no":"50","date":"2026年12月28日","org":"市场传闻／财经媒体与期货公司转述（非官方文件）","title":"传多晶硅按产能上限35%管控、年度产量配额约106万吨且属地化不可转让","summary":"12月28日市场再传主管部门拟按省下达硅料年度产量配额，总额约106万吨、属地化不可转让，另有“产能上限35%”说法；OFweek称有企业人士称接到产能上限管控要求、有机构认为“部分属实”，但截至12月28日未见工信部等正式文件或协会通稿，配额基数（名义产能 vs 在产产能）、年度、企业名单均未明确。按OFweek测算，名义产能354万吨×35%≈124万吨/年、在产290—295万吨×35%≈102—103万吨/年，而2027年需求约108—130万吨，不同基数下松紧方向相反。叠加2027年1月1日能耗新国标预期，12月28日盘面大涨5.87%。属传闻级，不能当已落地政策。【来源：OFweek/首创期货/公开媒体；置信度：低—中（未证实）】","prod":"多晶硅","nature":"传闻（部分证实）","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":30,"exec":10,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"传多晶硅按产能上限35%管控、年度产量配额约106万吨且属地化不可转让"},{"row":53,"no":"51","date":"2026年12月28日","org":"美国商务部国际贸易管理局（ITA）／联邦公报","title":"对华晶硅光伏电池反倾销行政复审终裁（2023年12月1日至2024年11月30日审查期）","summary":"联邦公报12月28日公布终裁（落款日期：2026年12月21日）：中国普遍实体税率238.95%本次未复审、维持不变；单独税率：Canadian Solar 25.43%、VSUN 6.25%，Boviet、BYD、JA Solar Vietnam、Jinko Malaysia、LONGi Malaysia、Runergy、Shanghai JA等20.71%；撤销对Maodi、Jinko Solar China、Chint的复审；对Anji DaSol、Hongkong Hello、LONGi Solar、Trina TEDC、Trina Solar Thailand 5家不予单独税率，适用238.95%。属行政复审终裁，非新立案；针对光伏电池/组件（含部分东南亚产能），非多晶硅直接关税，间接影响终端出口需求。【来源：美国联邦公报2026-26341；置信度：高】","prod":"光伏电池/组件（多晶硅间接）","nature":"贸易政策（间接）","cat":"fiscal","catName":"财税贸易","catColor":"#76539c","catBg":"#ede5f5","tools":["fiscal","demand"],"toolNames":"财税贸易 · 需求消纳","cred":100,"exec":95,"key":false,"signal":"财税贸易 / 需求消纳","metaAuto":false,"phase":4,"short":"对华晶硅光伏电池反倾销行政复审终裁（2023年12月1日至2024年11月30日审查期）"},{"row":54,"no":"52","date":"2026年12月24日 09:48（小作文标注）","org":"小作文／网络转发（未注明作者与出处）","title":"传：12月24日多晶硅会议有“北京发改委总局”人员线上参会并亲自主持","summary":"【原文要点】12月24日09:48传：周四多晶硅会议，北京“发改委总局”人员线上参会，并亲自主持。【核实】截至2026年12月28日，国家发展改革委、工业和信息化部、中国光伏行业协会官网均未见会议通知、参会名单或纪要；“北京发改委总局”不是规范机构名称。中泰期货12月24日称“本周四协会组织控产线上会议”，国贸期货12月25日称“今日召开协会控产线上会议”，只能旁证协会控产线上会议在市场信息中存在，不能确认部委人员参会或主持。会议具体日期、层级、主持人及内容均未证实。【来源：用户提供小作文、中泰期货／国贸期货公开研报；置信度：低】","prod":"多晶硅","nature":"传闻·未证实","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply","self"],"toolNames":"传闻预期 · 供给治理 · 行业自律","cred":35,"exec":15,"key":false,"signal":"传闻预期 / 供给治理 / 行业自律","metaAuto":false,"phase":4,"short":"传：12月24日多晶硅会议有“北京发改委总局”人员线上参会并亲自主持"},{"row":55,"no":"53","date":"2026年12月24日 14:31（小作文标注）","org":"小作文／网络转发（未注明作者与出处）","title":"传：多晶硅控产政策获国务院批准、按省控执行13个月、各省总量不可突破","summary":"【原文要点】12月24日14:31传：多晶政策已下来、国务院批准；按省控执行13个月；省里开会的两部委报国务院；每个省总量不可突破，否则处罚很重。【核实】截至2026年12月28日20:45，未检索到国务院、国家发展改革委、工业和信息化部、市场监管总局或中国光伏行业协会发布的正式文件、文号、通稿或答记者问；权威媒体亦未见“国务院批准”的确认。市场公开报道对配额仍以“传闻、待正式文件”表述。该说法所称“按省控制、各省总量不可突破”还与12月25日11:35“按企业维度核算、可跨省调配”的传闻直接冲突。具体期限、审批层级和处罚条款均未证实。【来源：用户提供小作文、公开检索；置信度：低】","prod":"多晶硅","nature":"传闻·未证实","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":15,"exec":8,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"传：多晶硅控产政策获国务院批准、按省控执行13个月、各省总量不可突破"},{"row":56,"no":"54","date":"2026年12月25日 11:35（小作文标注）","org":"小作文／网络转发（未注明作者与出处）","title":"传：最终配额按企业维度核算而非按省一刀切，允许企业在不同省份产能间灵活调配","summary":"【原文要点】12月25日11:35传：后续最终配额将按企业维度核算，而非按省一刀切，允许企业在不同省份的产能间灵活调配。【核实】截至2026年12月28日20:45，未找到主管部门或协会正式文件确认“按企业维度核算”或“跨省灵活调配”。该说法与12月24日14:31“按省控执行、每个省总量不可突破”以及12月28日09:00“省级指标不可跨区调剂、集团内部基地之间也不可调剂”的传闻互相矛盾；同期市场报道亦有“按省下达、属地化不可转让”等不同版本。配额口径尚未统一，不能据此推断企业可跨省调剂产量。【来源：用户提供小作文、公开报道交叉核对；置信度：低】","prod":"多晶硅","nature":"传闻·未证实（与后续矛盾）","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply"],"toolNames":"传闻预期 · 供给治理","cred":15,"exec":8,"key":false,"signal":"传闻预期 / 供给治理","metaAuto":false,"phase":4,"short":"传：最终配额按企业维度核算而非按省一刀切，允许企业在不同省份产能间灵活调配"},{"row":57,"no":"55","date":"2026年12月25日 13:46（小作文标注）","org":"小作文／网络转发（市场机构转述称“三道红线”）","title":"传：多晶硅“三道红线”——产量、能耗、库存联动；全年总产量目标100万吨以内、产能利用率35%以下、库存信托质押","summary":"【原文要点】12月25日13:46传：多晶硅行业划定“三道红线”，以“产量—能耗—库存”推动新一轮反内卷。一、产量：全国统一产量红线，全年总产量目标控制在100万吨以内（低于预期114万吨），行业产能利用率压减至35%以下；二、能耗：自2027年1月1日起执行能耗双控硬性指标，企业自行承担减产成本；三、库存与资金：由行业协会牵头引入信托融资模式，对库存产品质押锁定，缓解现金流并协同解决高库存；控产期13个月，对执行不到位、搞变通的地区严肃追究地方政府主体责任。【核实】中财期货12月25日公开报道确认市场流传“多晶硅行业划定三道红线，将通过‘产量—能耗—库存’推动新一轮反内卷”，并明确称“目前政策消息多为市场传言，后续关注正式文件”。据此，“三道红线”作为市场传闻存在，但100万吨、114万吨、35%、信托融资、13个月、问责等具体条款均无官方文件证实。可独立确认的相邻事实：GB 29447-2026《硅多晶和锗单位产品能源消耗限额》为强制性国家标准，2026年6月27日发布、2027年1月1日实施；工信部2026年12月25—26日会议提出做好光伏等产能调控。前者不能证明“能耗双控”传闻细节，后者也不含上述量化指标。另，市场报道中“35%”多指产能上限／产量指标比例，并非“产能利用率压减至35%以下”，口径需区分。【来源：用户提供小作文、中财期货报道、国家标准全文公开系统；置信度：低—中（仅传闻存在获旁证）】","prod":"多晶硅","nature":"传闻·部分证实（仅传闻存在）","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply","price"],"toolNames":"传闻预期 · 供给治理 · 价格秩序","cred":30,"exec":12,"key":false,"signal":"传闻预期 / 供给治理 / 价格秩序","metaAuto":false,"phase":4,"short":"传：多晶硅“三道红线”——产量、能耗、库存联动；全年总产量目标100万吨以内、产能利用率35%以下、库存信托质押"},{"row":58,"no":"56","date":"2026年12月28日 09:00（小作文标注）","org":"小作文／网络转发（未注明作者与出处）","title":"传：多晶硅产能封顶、省级指标不可跨区调剂、1月10日前上报、45000元／吨内控价及库存封存","summary":"【原文要点】12月28日09:00小作文称：工信部与发改委联合出台强制性产能管控，未来13个月产量总量定死，严禁突击生产或“跑冒滴漏”，违规将面临环保、安全、营业执照等处罚；省级指标不可跨区调剂，跨省及集团内部基地之间均不可调剂，企业按属地指标生产。各企业须在2027年1月10日前上报产能与生产计划；协会引入第三方通过电量、库存盘点进行月度核查，违规企业公示、发函，检查人员发现问题可获奖励。售价不得低于单基地完全成本（非现金成本），倡导封存现有几十万吨库存；参会企业一致同意自2026年12月26日起内部执行不低于45000元／吨销售内控价，后续逐步提价至4.8万元、5.5万元，贸易商低价出货风险可控。【核实】截至2026年12月28日20:45，未检索到工信部、发改委、市场监管总局或中国光伏行业协会发布的会议纪要、正式文件或通稿；上述具体日期、价格、处置措施均无官方来源。该说法中“省级指标不可跨区、集团内部基地也不可调剂”与12月25日11:35“按企业维度、允许跨省灵活调配”直接矛盾。2027年1月1日实施的GB 29447-2026能耗限额属已发布强标，但小作文所述“1月10日前上报”“第三方月度核查”“45000元内控价”“4.8万／5.5万提价”“封存库存”均无法核实。若企业间约定最低销售价，存在《价格法》《反垄断法》下的合规风险（是否违法需以监管认定为准）；东方财富股吧有个人帖12月28日质疑该文真实性，但属个人观点，不构成事实证据。【来源：用户提供小作文、公开检索、国家标准全文公开系统；置信度：低】","prod":"多晶硅","nature":"传闻·未证实（内部矛盾）","cat":"rumor","catName":"传闻预期","catColor":"#86664c","catBg":"#f1e7dc","tools":["rumor","supply","price"],"toolNames":"传闻预期 · 供给治理 · 价格秩序","cred":10,"exec":6,"key":false,"signal":"传闻预期 / 供给治理 / 价格秩序","metaAuto":false,"phase":4,"short":"传：多晶硅产能封顶、省级指标不可跨区调剂、1月10日前上报、45000元／吨内控价及库存封存"},{"row":59,"no":"57","date":"2026年12月28日 10:07（稿源时间；官网页面10:57）","org":"全国人大常委会／新华网（中国人大网转载）","title":"《价格法修正草案》提请十四届全国人大常委会第二十六次会议初次审议","summary":"12月28日，价格法修正草案提请十四届全国人大常委会第二十六次会议初次审议。草案共11条，旨在进一步规范价格行为、强化价格监管、维护正常价格秩序；健全价格治理机制，坚决整治低价无序竞争；完善政府定价程序，保障政府定价科学合理；补充完善法律责任。价格法修改遵循的总体思路：一是坚持法治与改革相协同，贯彻落实机构改革要求，并将实践中价格监管治理经验和成熟有效做法上升为法律制度；二是坚持问题导向，补齐制度短板，增强法律的适应性、针对性、时效性；三是坚持“小切口”修法，聚焦不适应现实需要的有关内容作针对性完善。属正式提请审议的法律修正草案，尚在审议程序、尚未生效；通稿未直接提及多晶硅配额或具体价格水平，不宜将其解读为多晶硅产量配额或4.5万元内控价政策。【来源：中国人大网转新华网/新华社，2026年12月28日；置信度：高】","prod":"光伏全产业链（价格秩序）","nature":"法律修订·初审","cat":"price","catName":"价格秩序","catColor":"#a6423a","catBg":"#f5e1dd","tools":["price"],"toolNames":"价格秩序","cred":100,"exec":35,"key":true,"signal":"价格法初审：低价竞争法治化","metaAuto":false,"phase":4,"short":"《价格法修正草案》提请十四届全国人大常委会第二十六次会议初次审议"}],"phases":[{"id":0,"no":"I","date":"2025年8月—2025年12月","title":"从“内卷”定调到政策试探","desc":"六部门座谈、收储传闻、年度大会：先确认问题，再寻找工具。","future":false},{"id":1,"no":"II","date":"2026年1月—2026年6月","title":"价格秩序与强标启动：先踩刹车","desc":"反垄断约谈、叫停协会限价、退税归零、安全/铭牌/能效标准密集出台。","future":false},{"id":2,"no":"III","date":"2026年6月—2026年10月","title":"成本与合规：从喊话到规则","desc":"成本核算模型、价格合规指引、133号/1303号文；自律让位于法治化。","future":false},{"id":3,"no":"IV","date":"2026年10月—2026年11月","title":"标准与制度补位","desc":"规范条件、技术出口目录、分级分类标准、利用率办法与央企整合。","future":false},{"id":4,"no":"V","date":"2026年12月9日—12月28日","title":"年末冲刺与预期升温","desc":"中央经济工作会议、协会座谈会、工信部会议、广期所公告、价格法初审；传闻密集。","future":false},{"id":5,"no":"VI","date":"2026年12月29日—2027年→","title":"验证期：强标实施、价格法进程与需求修复","desc":"政策进入执行与验证；新增政策自动归入此阶段，持续观察文件、开工、库存、现货与持仓。","future":true}],"tools":[{"key":"supply","name":"供给治理","short":"产能 / 配额 / 整合","icon":"▦","color":"#b9622a","bg":"#f8e7d7","desc":"淘汰落后、控新增、兼并重组；配额与收储目前多为预期。","count":37,"examples":"产能调控、落后产能退出、兼并重组、配额传闻"},{"key":"price","name":"价格秩序","short":"反垄断 / 成本 / 价格法","icon":"⚖","color":"#a6423a","bg":"#f5e1dd","desc":"设定竞争边界：禁止协同限产限价，同时用成本与法律约束低价倾销。","count":25,"examples":"反垄断约谈、叫停限价、成本核算、价格合规、价格法"},{"key":"standard","name":"标准门槛","short":"能耗 / 安全 / 能效","icon":"◇","color":"#2f7d6a","bg":"#e0f0eb","desc":"把“反内卷”转成可检验的准入条件，过渡期后强制实施。","count":15,"examples":"能耗限额、安全规范、铭牌标准、能效等级、规范条件"},{"key":"fiscal","name":"财税贸易","short":"退税 / 技术出口 / 关税","icon":"↗","color":"#76539c","bg":"#ede5f5","desc":"出口退税归零、技术出口管理、海外贸易摩擦，改变供需与成本。","count":5,"examples":"出口退税归零、技术出口目录、美欧贸易救济"},{"key":"demand","name":"需求消纳","short":"利用率 / 电力法 / 新能源","icon":"◉","color":"#2f6f9f","bg":"#e1edf6","desc":"稳预期、扩消纳；电力法与利用率统计是中长期制度供给。","count":6,"examples":"利用率管理、电力法、绿电直连、新能源消纳"},{"key":"self","name":"行业自律","short":"协会 / 倡议 / 闭门会","icon":"◎","color":"#92732a","bg":"#f3ecd8","desc":"协会与龙头企业推动成本、质量、限产共识，但受反垄断约束。","count":17,"examples":"协会座谈、成本模型、闭门会、自律倡议"},{"key":"market","name":"市场与交易","short":"报价 / 期货规则","icon":"≈","color":"#4d7a55","bg":"#e5efe3","desc":"成交价、开工与库存数据，以及期交所手续费等交易规则。","count":5,"examples":"成交价、开工与库存、期货手续费、交易规则"},{"key":"rumor","name":"传闻预期","short":"小作文 / 配额传闻","icon":"?","color":"#86664c","bg":"#f1e7dc","desc":"未经官方文件确认的版本；只能作为预期交易线索，不能当落地政策。","count":15,"examples":"106万吨、35%产能、三道红线、内控价、收储"}],"rumors":[{"id":1,"time":"2026年12月24日 09:48","title":"周三多晶硅会议，北京“发改委总局”的人线上参会并亲自主持","status":"部分证实（会议存在）","statusClass":"partial","cred":35,"exec":15,"points":["会议存在：中泰期货、国贸期货与 Ofweek 均有公开提及","主持人/部门层级未证实","是否形成配额/收储共识：未证实"],"claim":"传：周四多晶硅会议，北京“发改委总局”的人线上参会，并亲自主持。中泰期货12月24日晨报对应“本周四多晶硅会议”的开放说法。","verify":"1. 中泰期货2026年12月24日晨报：本周四多晶硅会议，北京“发改委总局”相关人员线上参会并主持；未点名具体司局或人员。\n2. 国贸期货2026年12月25日日报：12月24日多晶硅会议召开，会议邀请咨询小厂，但无正式通稿或纪要，会议内容需另行核实。\n3. 截至2026年12月28日20:45，国家发展改革委、国家市场监管总局、中国光伏行业协会官网未见会议通稿、纪要或主持人信息。\n4. “发改委总局”非规范机构名，不能据此确认为国家发展改革委；主持人姓名、职务和参会范围均无法核实。","sourceText":"中泰期货 12月24日晨报；国贸期货 12月25日日报；Ofweek 12月28日会议报道。","sources":[{"label":"中泰期货 12月24日晨报","url":"https://qhweb.eastmoney.com/news/202612243962999791.html"},{"label":"国贸期货 12月25日日报","url":"https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rtid/851593850219/index.phtml"},{"label":"Ofweek 12月28日会议报道","url":"https://solar.ofweek.com/2026-12/ART-260008-8420-30718815.html"}],"advice":"仅记录为“会议存在”传闻；等待正式会议通稿、议程或会后新闻稿；名称/主持人/会议内容均不进入主表“政策”列。","policyRow":54,"policyTitle":"传：12月24日多晶硅会议有“北京发改委总局”人员线上参会并亲自主持","plotX":35,"plotY":15,"shortLabel":"会议(部分)","labelDx":10,"labelDy":-8,"labelAnchor":"start"},{"id":2,"time":"2026年12月24日 14:31","title":"多晶硅政策已下来，国务院批准，按省控13个月，每省总量不可突破","status":"未证实","statusClass":"unverified","cred":15,"exec":8,"points":["未见国务院/部委正式文件或通稿","“按省控制”与12月25日“按企业维度”版本冲突","无责任主体、计算公式与处罚条款"],"claim":"传：多晶硅政策已下来，国务院批准；按省控制13个月；每省总量不可突破。12月24日14:31小作文；署名为市场传闻。","verify":"1. 截至2026年12月28日20:45，未检索到国务院、国家发展改革委、工业和信息化部、市场监管总局或中国光伏行业协会发布的正式文件、发文号、官方新闻稿或会议纪要。\n2. 该传闻所称“按省控制、每省总量不可突破”与12月25日11:35“企业维度核算、可跨省调配”的版本直接冲突；尚不能确定哪一个为最终定案。\n3. “13个月”期限与“每省总量不可突破”均无文件依据；若正式落地，应有责任主体、配额计算公式、监督核查和处罚条款。","sourceText":"公开检索国务院、国家发改委、工信部、市场监管总局、中国光伏行业协会官网，截至2026年12月28日20:45。","sources":[],"advice":"仅作传闻记录，不写入正式政策；观察后续是否出现国务院/发改委文件及省级配额细则。","policyRow":55,"policyTitle":"传：多晶硅控产政策获国务院批准、按省控执行13个月、各省总量不可突破","plotX":13,"plotY":8,"shortLabel":"按省控制(未)","labelDx":10,"labelDy":22,"labelAnchor":"start"},{"id":3,"time":"2026年12月25日 11:35","title":"后续配额将按企业维度核算，而非按省一刀切，允许企业在不同省份间灵活调配","status":"未证实（与前后版本冲突）","statusClass":"unverified","cred":15,"exec":8,"points":["未检索到部委/协会文件确认","与12月24日“按省控制”直接冲突","与12月28日“省级指标不可跨区”冲突","仅能说明传闻版本切换"],"claim":"传：今后配额分配将按企业维度核算，而非按省一刀切；允许企业在不同省份间灵活调配。12月25日11:35小作文；未注明作者与出处。","verify":"1. 截至2026年12月28日20:45，未检索到工业和信息化部、国家发展改革委、市场监管总局、中国光伏行业协会发布的正式文件、发文号、会议纪要或新闻稿，确认“企业维度核算”。\n2. 该说法与12月24日14:31“按省控制、每省总量不可突破”以及12月28日09:00“省级指标不可跨区、集团内部基地不可调剂”均直接冲突。\n3. 12月16日 Mysteel 报道与12月28日 Ofweek 公开报道均未确认“配额明确”“跨省灵活调配”。\n4. 若确有企业维度配额，至少应明确企业名单、计算公式、跨省调剂规则、监管主体；目前均无。","sourceText":"Mysteel 2026年12月16日公开报道；Ofweek 2026年12月28日会议报道；工作簿核实记录。","sources":[{"label":"Mysteel 12月16日公开报道","url":"https://xny.mysteel.com/a/26121613/96C2AFCE1FB4B89B.html"},{"label":"Ofweek 12月28日会议报道","url":"https://solar.ofweek.com/2026-12/ART-260008-8420-30718815.html"}],"advice":"标注“未证实（与前后版本冲突）”；不要把“按企业核算”当成落地政策；等待正式文件与配额细则。","policyRow":56,"policyTitle":"传：最终配额按企业维度核算而非按省一刀切，允许企业在不同省份产能间灵活调配","plotX":19,"plotY":13,"shortLabel":"按企业(未)","labelDx":10,"labelDy":-10,"labelAnchor":"start"},{"id":4,"time":"2026年12月25日 13:46","title":"多晶硅“三道红线”：产量—能耗—库存联动，全年总产量目标100万吨以内、产能利用率35%以下、库存信托质押","status":"传闻·部分证实（仅传闻存在）","statusClass":"partial","cred":30,"exec":12,"points":["中财期货、Ofweek、SMM 等确有“三道红线”转述","未见正式文件，条款相互矛盾","GB 29447-2026 是能耗限额强标，但不是“35%产能利用率”"],"claim":"传：多晶硅划定“三道红线”，以“产量—能耗—库存”推动新一轮反内卷。\n一、产量：全年总产量控制100万吨以内（低于预期14万吨），行业产能利用率压减至35%以下；\n二、能耗：自2027年1月1日起执行能耗双控约束性指标，企业自行承担减量成本；\n三、库存与资金：由行业协会牵头、引入信托融资模式对库存产品进行质押锁定，在缓解企业现金流压力同时，协同解决行业库存问题。\n履约期限13个月；对执行不到位、敷衍应付的地区，依法依规严肃追究地方政府主体责任。\n（原文要点，依据用户提供小作文/公开报道整理）","verify":"1. 中财期货2026年12月25日报告明确写道：“周五市场消息，多晶硅行业划定三道红线，将通过产能—能耗—库存联动推动新一轮反内卷，不过目前多晶硅期货已对相关消息进行交易……” 该报告同时强调：多晶硅“三道红线”仅为市场传闻，未见官方文件，不能作为投资依据。\n2. 截至2026年12月28日20:45，未检索到国家发展改革委、工业和信息化部、市场监管总局、中国光伏行业协会发布“三道红线”“100万吨”“库存信托融资”的正式文件或通稿。\n3. GB 29447-2026《硅多晶和锗单位产品能源消耗限额》已正式发布，2027年1月1日起实施；但该标准规定的是能耗限额，与“产能利用率35%以下”不是同一指标，不能混同。\n4. “100万吨”与12月28日09:00传闻“约106万吨”不一致；市场报道中的“35%”多指产能上限/产量占比，不是“产能利用率压至35%以下”，不要混同。","sourceText":"中财期货 2026年12月25日报告；GB 29447-2026 国家标准全文；Ofweek 2026年12月28日会议报道；工作簿核实记录。","sources":[{"label":"GB 29447-2026 国家标准全文","url":"https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=84027380EDE1A0D4E3ECE70F3D386B57"},{"label":"Ofweek 12月28日会议报道","url":"https://solar.ofweek.com/2026-12/ART-260008-8420-30718815.html"}],"advice":"标注“传闻·部分证实（仅传闻存在）”；区分“传闻被转述”与“政策已落地”；关注 GB 29447-2026 实施公告与能耗限额监管，而非把“35%”当成已经执行。","policyRow":57,"policyTitle":"传：多晶硅“三道红线”——产量、能耗、库存联动；全年总产量目标100万吨以内、产能利用率35%以下、库存信托质押","plotX":30,"plotY":12,"shortLabel":"三道红线(传)","labelDx":10,"labelDy":10,"labelAnchor":"start"},{"id":5,"time":"2026年12月28日 09:00","title":"多晶硅产能封顶、省级指标不可跨区调剂、1月10日前上报、45000元/吨内控价及库存封存等","status":"未证实（内部矛盾版本）","statusClass":"unverified","cred":10,"exec":6,"points":["内容具体、数字多，但无任何官方文件","“省级不可跨区”与12月25日“可跨省调配”冲突","“45000元/吨内控价”涉及价格合规风险","盘面大涨不能证明传闻为真"],"claim":"受：12月28日09:00小作文称，工信部与发改委联合出台强制性产能管控，未来13个月产量总量锁定，严禁新增产能、严禁“跑冒滴漏”；违规将面临断电、环保、安全生产及行业禁入处罚；省级指标不可跨区调剂、跨省及集团内基地之间均不可调剂；企业须在2027年1月10日前上报产能与生产计划；协会引入第三方月度核查，发现企业超产，罚没保证金；违规企业产能指标不得跨省转让；若查到问题，扣减当地政府指标；倡议多晶硅建立库存封存机制，库存不低于45000元/吨内控价，后续逐步提至4.8万元/5.5万元；贸易商不得低价出货；传闻要求企业自2026年12月26日起执行。","verify":"1. 截至2026年12月28日20:45，未检索到工业和信息化部、国家发展改革委、市场监管总局或中国光伏行业协会发布的会议纪要、正式文件或官方通稿；上述条款均无官方来源。\n2. 该传闻与12月25日11:35“按企业维度核算、允许跨省灵活调配”直接矛盾；两者不能同时为真。\n3. 若省级指标“不可跨区调剂”且“集团内部基地也不可调剂”，将改变集团内产能布局；目前无正式文件可核。\n4. “2027年1月10日前上报”“45000元/吨内控价”“库存封存”“电、环保、安全、行业禁入处罚”等方式并无正式文件，属于市场传闻；不能作为交易依据。\n5. 12月28日盘面大涨5.87%与传闻扩散同时出现，但盘面上涨只能说明预期交易，不能证明传闻为真；需区分价格反应与事实证据。","sourceText":"工作簿《核实记录_12月24-28日小作文》；Ofweek 2026年12月28日会议报道。","sources":[{"label":"工作簿：核实记录_12月24-28日小作文","url":"#rumors"},{"label":"Ofweek 12月28日会议报道","url":"https://solar.ofweek.com/2026-12/ART-260008-8420-30718815.html"}],"advice":"标注“传闻·未证实”，记录传闻内容与版本冲突；不作为正式政策引用；等待部委文件、会议通稿、协会公告及企业公告。","policyRow":58,"policyTitle":"传：多晶硅产能封顶、省级指标不可跨区调剂、1月10日前上报、45000元／吨内控价及库存封存","plotX":10,"plotY":6,"shortLabel":"内控价(未)","labelDx":9,"labelDy":-10,"labelAnchor":"start"},{"id":6,"time":"2026年12月28日 10:07","title":"《价格法修正草案》提请十四届全国人大常委会第二十六次会议初次审议","status":"已证实（官方）","statusClass":"verified","cred":100,"exec":35,"points":["全国人大网/新华网12月28日报道确认","草案共11条，属法律修订程序","尚未生效；与配额传闻无关"],"claim":"据《价格法修正草案》审议报道，草案于2026年12月28日提请十四届全国人大常委会第二十六次会议初次审议；报道未提及多晶硅配额或价格。用户将“价格法修正”作为小作文传闻，需与政策事实分开。","verify":"1. 中国人大网转新华网2026年12月28日报道：价格法修正草案提请十四届全国人大常委会第二十六次会议初次审议。\n2. 报道称草案共11条，包含价格机制、价格监管、价格调控、法律责任等内容；属于法律修订程序。\n3. 报道未提及多晶硅配额或具体价格；不能据此推定多晶硅供给收缩或价格目标。\n4. 草案需经审议、表决等程序，尚未生效；执行度暂按立法进程评估（35分）。","sourceText":"中国人大网转新华网：价格法修正草案初审报道。","sources":[{"label":"中国人大网（新华网）：价格法修正草案初审","url":"http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459502.html"}],"advice":"列作正式政策：已证实（官方）；继续跟踪后续审议、表决与实施时间；注意其与配额传闻无关。","policyRow":59,"policyTitle":"《价格法修正草案》提请十四届全国人大常委会第二十六次会议初次审议","plotX":100,"plotY":35,"shortLabel":"价格法初审(官方)","labelDx":-8,"labelDy":24,"labelAnchor":"end"}]};</script>
+<script>(function () {
+  "use strict";
+  const state = { q: "", cat: "all", tool: null, keyOnly: false };
+
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function nl2br(s) {
+    return esc(s).replace(/\n/g, "<br>");
+  }
+
+  function scoreColor(v) {
+    if (v >= 70) return "#2f7d6a";
+    if (v >= 40) return "#b37a2a";
+    return "#a6423a";
+  }
+
+  function bar(label, value) {
+    const c = scoreColor(value);
+    return (
+      '<div class="score-row"><span class="score-label">' + esc(label) + '</span>' +
+      '<span class="bar"><i style="width:' + Math.max(0, Math.min(100, value)) + '%;background:' + c + '"></i></span>' +
+      '<span class="score-num">' + value + '</span></div>'
+    );
+  }
+
+  function scoreBlock(p, compact) {
+    return (
+      '<div class="' + (compact ? "rumor-scores" : "p-scores-full") + '">' +
+      bar("可信度", p.cred) + bar("执行度", p.exec) + "</div>"
+    );
+  }
+
+  function renderStats() {
+    const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+    set("statPolicies", DATA.policies.length);
+    set("statRumors", DATA.rumors.length);
+    set("statTools", DATA.tools.length);
+    set("statScenarios", 3);
+    const generated = $("#generatedAt");
+    if (generated && DATA.meta) generated.textContent = DATA.meta.generatedAt;
+  }
+
+  function renderTools() {
+    const box = $("#toolGrid");
+    if (!box) return;
+    box.innerHTML = DATA.tools.map(t => (
+      '<button type="button" class="tool-card" data-tool="' + esc(t.key) + '" style="--tool:' + esc(t.color) + ';--toolbg:' + esc(t.bg) + '">' +
+        '<span class="tool-icon">' + esc(t.icon) + '</span>' +
+        '<span class="tool-count">' + t.count + '条</span>' +
+        '<span class="tool-name">' + esc(t.name) + '</span>' +
+        '<span class="tool-short">' + esc(t.short) + '</span>' +
+        '<span class="tool-desc">' + esc(t.desc) + '</span>' +
+        '<span class="tool-examples">例：' + esc(t.examples) + '</span>' +
+      '</button>'
+    )).join("");
+    $$(".tool-card", box).forEach(btn => btn.addEventListener("click", () => setTool(btn.dataset.tool)));
+  }
+
+  function renderKeyRail() {
+    const box = $("#keyRail");
+    if (!box) return;
+    const keys = DATA.policies.filter(p => p.key).slice().reverse();
+    box.innerHTML = keys.map(p => (
+      '<button type="button" class="rail-card" data-open-row="' + p.row + '">' +
+        '<span class="rail-date">' + esc(p.date) + '</span>' +
+        '<span class="rail-title">' + esc(p.signal || p.short) + '</span>' +
+        '<span class="rail-org">' + esc(p.org) + '</span>' +
+      '</button>'
+    )).join("");
+    $$(".rail-card", box).forEach(btn => btn.addEventListener("click", () => openPolicy(Number(btn.dataset.openRow))));
+  }
+
+  function buildCategoryChips() {
+    const box = $("#categoryChips");
+    if (!box) return;
+    const cats = [];
+    const seen = {};
+    DATA.policies.forEach(p => {
+      if (!seen[p.cat]) {
+        seen[p.cat] = true;
+        cats.push({ key: p.cat, name: p.catName, color: p.catColor, bg: p.catBg, count: 0 });
+      }
+    });
+    cats.forEach(c => { c.count = DATA.policies.filter(p => p.cat === c.key).length; });
+    DATA.catChips = cats;
+    box.innerHTML =
+      '<button type="button" class="chip-btn active" data-cat="all">全部<b>' + DATA.policies.length + '</b></button>' +
+      cats.map(c => (
+        '<button type="button" class="chip-btn" data-cat="' + esc(c.key) + '" style="--cat:' + esc(c.color) + ';--catbg:' + esc(c.bg) + '">' +
+          esc(c.name) + '<b>' + c.count + '</b></button>'
+      )).join("");
+    $$(".chip-btn", box).forEach(btn => btn.addEventListener("click", () => setCategory(btn.dataset.cat)));
+  }
+
+  function getFiltered() {
+    const q = state.q.trim().toLowerCase();
+    return DATA.policies.filter(p => {
+      if (state.cat !== "all" && p.cat !== state.cat) return false;
+      if (state.tool && !p.tools.includes(state.tool)) return false;
+      if (state.keyOnly && !p.key) return false;
+      if (!q) return true;
+      const hay = [p.date, p.org, p.title, p.summary, p.nature, p.catName, p.toolNames].join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+  }
+
+  function policyCard(p) {
+    const tools = p.tools.map(k => DATA.toolMap[k]).filter(Boolean).map(t => t.name).join(" · ");
+    return (
+      '<details class="p-card' + (p.key ? " is-key" : "") + '" data-row="' + p.row + '">' +
+        '<summary>' +
+          '<div class="p-date">' + esc(p.date) + (p.key ? '<span class="key-badge">关键信号</span>' : "") + '</div>' +
+          '<div class="p-title">' + esc(p.title) + '</div>' +
+          '<span class="p-cat" style="--cat:' + esc(p.catColor) + ';--catbg:' + esc(p.catBg) + '">' + esc(p.catName) + '</span>' +
+          '<div class="p-mini-scores"><span>可信 ' + p.cred + '</span><span>执行 ' + p.exec + '</span></div>' +
+        '</summary>' +
+        '<div class="p-body">' +
+          '<div class="p-meta">' +
+            '<span><b>序号</b>' + esc(p.no) + '</span>' +
+            '<span><b>发布</b>' + esc(p.org) + '</span>' +
+            '<span><b>属性</b>' + esc(p.nature) + '</span>' +
+            '<span><b>品种</b>' + esc(p.prod) + '</span>' +
+            '<span><b>信号</b>' + esc(p.signal || "—") + '</span>' +
+          '</div>' +
+          '<div class="p-meta"><span><b>涉及工具</b>' + esc(tools || "—") + '</span></div>' +
+          scoreBlock(p, false) +
+          '<p class="p-summary">' + nl2br(p.summary) + '</p>' +
+        '</div>' +
+      '</details>'
+    );
+  }
+
+  function renderPolicies() {
+    const timeline = $("#timeline");
+    const resultLine = $("#resultLine");
+    if (!timeline) return;
+    const filtered = getFiltered();
+    if (resultLine) {
+      let bits = ["显示 <b>" + filtered.length + "</b> / " + DATA.policies.length + " 条政策"];
+      if (state.cat !== "all") {
+        const c = DATA.catChips.find(x => x.key === state.cat);
+        if (c) bits.push("类别：" + esc(c.name));
+      }
+      if (state.tool) bits.push("工具：" + esc(DATA.toolMap[state.tool].name));
+      if (state.keyOnly) bits.push("仅关键节点");
+      if (state.q.trim()) bits.push("检索：" + esc(state.q.trim()));
+      resultLine.innerHTML = bits.join(" · ");
+    }
+    const activeFilters = state.q.trim() || state.cat !== "all" || state.tool || state.keyOnly;
+    let html = "";
+    DATA.phases.forEach(ph => {
+      const rows = filtered.filter(p => p.phase === ph.id);
+      if (!rows.length && !(ph.future && !activeFilters)) return;
+      html +=
+        '<div class="phase-block">' +
+          '<div class="phase-head">' +
+            '<span class="phase-no">' + esc(ph.no) + '</span>' +
+            '<div><div class="phase-date">' + esc(ph.date) + '</div><h3>' + esc(ph.title) + '</h3><p>' + esc(ph.desc) + '</p></div>' +
+            (rows.length ? '<span class="phase-count">' + rows.length + ' 条</span>' : "") +
+          '</div>';
+      if (rows.length) {
+        html += '<div class="policy-list">' + rows.map(policyCard).join("") + '</div>';
+      } else if (ph.future) {
+        html += '<div class="policy-list"><div class="note-box"><p style="margin:0">后续观察窗口：GB 29447-2026 于 2027年1月1日强制实施；价格法修订仍在立法程序；行业整合、配额与内控价传闻均需正式文件。关注开工率、库存、N型致密料价格与 PS2704 持仓是否同步验证。</p></div></div>';
+      }
+      html += '</div>';
+    });
+    if (!html) {
+      html = '<div class="note-box"><p style="margin:0">没有匹配的政策条目。试试清空搜索或切回“全部”。</p></div>';
+    }
+    timeline.innerHTML = html;
+  }
+
+  function setTool(key) {
+    state.tool = key;
+    state.cat = "all";
+    state.keyOnly = false;
+    const cb = $("#keyOnly"); if (cb) cb.checked = false;
+    syncActiveChips();
+    renderPolicies();
+    const el = $("#policies");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function setCategory(cat) {
+    state.cat = cat;
+    state.tool = null;
+    syncActiveChips();
+    renderPolicies();
+  }
+
+  function syncActiveChips() {
+    $$(".chip-btn").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.cat === state.cat && !state.tool);
+    });
+  }
+
+  function openPolicy(row) {
+    state.q = "";
+    state.cat = "all";
+    state.tool = null;
+    state.keyOnly = false;
+    const search = $("#search");
+    if (search) search.value = "";
+    const keyOnly = $("#keyOnly");
+    if (keyOnly) keyOnly.checked = false;
+    syncActiveChips();
+    renderPolicies();
+    const el = document.querySelector('details.p-card[data-row="' + row + '"]');
+    if (el) {
+      el.open = true;
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.classList.remove("flash");
+      void el.offsetWidth;
+      el.classList.add("flash");
+    }
+  }
+
+  function renderRumors() {
+    const box = $("#rumorGrid");
+    if (!box) return;
+    box.innerHTML = DATA.rumors.map(r => {
+      const src = (r.sources || []).map(s => (
+        '<a class="text-link" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + '</a>'
+      )).join(" · ");
+      return (
+        '<article class="rumor-card ' + esc(r.statusClass) + '" id="rumor-' + r.id + '">' +
+          '<div class="rumor-head"><span class="rumor-time">' + esc(r.time) + '</span><span class="status ' + esc(r.statusClass) + '">' + esc(r.status) + '</span></div>' +
+          '<h3>' + esc(r.title) + '</h3>' +
+          scoreBlock(r, true) +
+          '<ul class="rumor-bullets">' + r.points.map(x => '<li>' + esc(x) + '</li>').join("") + '</ul>' +
+          (r.policyRow ? '<div style="margin-top:8px"><button type="button" class="text-link" data-open-row="' + r.policyRow + '">查看主表对应条目：' + esc(r.policyTitle || ("第 " + r.policyRow + " 行")) + ' ↓</button></div>' : "") +
+          '<details class="rumor-detail"><summary>展开核实依据、原文与来源</summary>' +
+            '<div class="detail-block"><b>原文要点</b><p>' + nl2br(r.claim) + '</p></div>' +
+            '<div class="detail-block"><b>核实依据</b><p>' + nl2br(r.verify) + '</p></div>' +
+            '<div class="detail-block"><b>来源链接</b>' + (src || '<p>' + esc(r.sourceText || "—") + '</p>') + '</div>' +
+            '<div class="detail-block"><b>处理建议</b><p>' + nl2br(r.advice) + '</p></div>' +
+          '</details>' +
+        '</article>'
+      );
+    }).join("");
+    $$("[data-open-row]", box).forEach(btn => btn.addEventListener("click", () => openPolicy(Number(btn.dataset.openRow))));
+  }
+
+  function renderMatrix() {
+    const box = $("#matrixChart");
+    if (!box) return;
+    const W = 620, H = 410, L = 58, R = 26, T = 28, B = 46;
+    const iw = W - L - R, ih = H - T - B;
+    const x = v => L + v / 100 * iw;
+    const y = v => T + ih - v / 100 * ih;
+    let s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="小作文可信度与执行度矩阵">';
+    // quadrants
+    s += '<rect x="' + L + '" y="' + T + '" width="' + iw / 2 + '" height="' + ih / 2 + '" fill="#fbf8f1"/>';
+    s += '<rect x="' + (L + iw / 2) + '" y="' + T + '" width="' + iw / 2 + '" height="' + ih / 2 + '" fill="#eef5f2"/>';
+    s += '<rect x="' + L + '" y="' + (T + ih / 2) + '" width="' + iw / 2 + '" height="' + ih / 2 + '" fill="#f7f2ea"/>';
+    s += '<rect x="' + (L + iw / 2) + '" y="' + (T + ih / 2) + '" width="' + iw / 2 + '" height="' + ih / 2 + '" fill="#f3f7f1"/>';
+    // grid
+    [0, 20, 40, 60, 80, 100].forEach(v => {
+      s += '<line x1="' + x(v) + '" y1="' + T + '" x2="' + x(v) + '" y2="' + (T + ih) + '" stroke="#e0d8ca" stroke-width="1"/>';
+      s += '<text x="' + x(v) + '" y="' + (T + ih + 17) + '" class="axis-label" text-anchor="middle">' + v + '</text>';
+      s += '<line x1="' + L + '" y1="' + y(v) + '" x2="' + (L + iw) + '" y2="' + y(v) + '" stroke="#e0d8ca" stroke-width="1"/>';
+      s += '<text x="' + (L - 8) + '" y="' + (y(v) + 4) + '" class="axis-label" text-anchor="end">' + v + '</text>';
+    });
+    // threshold
+    s += '<line x1="' + x(50) + '" y1="' + T + '" x2="' + x(50) + '" y2="' + (T + ih) + '" stroke="#b9a58f" stroke-width="1.3" stroke-dasharray="4 4"/>';
+    s += '<line x1="' + L + '" y1="' + y(50) + '" x2="' + (L + iw) + '" y2="' + y(50) + '" stroke="#b9a58f" stroke-width="1.3" stroke-dasharray="4 4"/>';
+    s += '<text x="' + (L + 12) + '" y="' + (y(50) + 18) + '" class="quad-label" text-anchor="start">低可信 / 低执行</text>';
+    s += '<text x="' + (L + iw - 12) + '" y="' + (T + ih - 12) + '" class="quad-label" text-anchor="end">高可信 / 低执行</text>';
+    s += '<text x="' + (L + 12) + '" y="' + (T + 16) + '" class="quad-label" text-anchor="start">低可信 / 高执行</text>';
+    s += '<text x="' + (L + iw - 12) + '" y="' + (T + 16) + '" class="quad-label" text-anchor="end">高可信 / 高执行</text>';
+    // axis labels
+    s += '<text x="' + (L + iw / 2) + '" y="' + (H - 8) + '" class="axis-label" text-anchor="middle">可信度 →</text>';
+    s += '<text x="16" y="' + (T + ih / 2) + '" class="axis-label" text-anchor="middle" transform="rotate(-90 16 ' + (T + ih / 2) + ')">执行度 →</text>';
+    // points
+    DATA.rumors.forEach(r => {
+      const cx = x(r.plotX), cy = y(r.plotY);
+      const col = r.statusClass === "verified" ? "#2f7d6a" : (r.statusClass === "partial" ? "#b9622a" : "#8f775f");
+      s += '<circle cx="' + cx + '" cy="' + cy + '" r="6" fill="' + col + '" stroke="#fff" stroke-width="2"/>';
+      s += '<text x="' + (cx + r.labelDx) + '" y="' + (cy + r.labelDy) + '" class="point-label" text-anchor="' + esc(r.labelAnchor || "start") + '">' + esc(r.shortLabel) + '</text>';
+    });
+    s += '</svg>';
+    box.innerHTML = s;
+  }
+
+  function bindControls() {
+    const search = $("#search");
+    if (search) {
+      let timer = null;
+      search.addEventListener("input", () => {
+        state.q = search.value;
+        clearTimeout(timer);
+        timer = setTimeout(renderPolicies, 80);
+      });
+    }
+    const key = $("#keyOnly");
+    if (key) key.addEventListener("change", () => { state.keyOnly = key.checked; renderPolicies(); });
+    const reset = $("#resetFilters");
+    if (reset) reset.addEventListener("click", () => {
+      state.q = ""; state.cat = "all"; state.tool = null; state.keyOnly = false;
+      if (search) search.value = "";
+      if (key) key.checked = false;
+      syncActiveChips();
+      renderPolicies();
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    DATA.toolMap = {};
+    DATA.tools.forEach(t => { DATA.toolMap[t.key] = t; });
+    renderStats();
+    renderTools();
+    renderKeyRail();
+    buildCategoryChips();
+    renderRumors();
+    renderMatrix();
+    bindControls();
+    renderPolicies();
+  });
+})();
+</script>
+</body>
+</html>
