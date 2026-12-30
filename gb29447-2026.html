@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GB 29447-2026 多晶硅能耗新国标：产能影响、企业达标度与机构研判</title>
+<style>
+:root{
+  --paper:#f5f0e6;
+  --paper-2:#ece4d6;
+  --ink:#1c2732;
+  --ink-soft:#4e5b68;
+  --line:#d8cfbf;
+  --orange:#cf5f2f;
+  --orange-soft:#f6e4d8;
+  --teal:#1c7a6c;
+  --teal-soft:#dff1ec;
+  --blue:#2d5279;
+  --blue-soft:#e4edf5;
+  --gold:#a77820;
+  --gold-soft:#f5ebd2;
+  --white:#fffdf8;
+  --shadow:0 14px 40px rgba(44,34,20,.08);
+  --radius:20px;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(circle at 8% 2%, rgba(207,95,47,.08), transparent 30%),
+    radial-gradient(circle at 94% 18%, rgba(28,122,108,.07), transparent 28%),
+    var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,240,230,.9);
+  border-bottom:1px solid rgba(216,207,191,.8);
+  backdrop-filter:blur(14px);
+}
+.topbar-inner{
+  max-width:1200px;margin:0 auto;padding:12px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand-mark{
+  width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  color:#fff;background:var(--orange);font-family:var(--serif);font-size:16px;
+  box-shadow:0 4px 10px rgba(207,95,47,.25);
+}
+nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{
+  color:var(--ink-soft);font-size:13px;white-space:nowrap;padding:7px 10px;border-radius:99px;
+}
+nav a:hover,nav a.active{background:var(--white);color:var(--ink);text-decoration:none;box-shadow:0 1px 0 var(--line)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px 80px}
+.hero{
+  display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,.72fr);gap:44px;
+  padding:64px 0 34px;align-items:center;
+}
+.eyebrow{font-size:12px;letter-spacing:.17em;color:var(--orange);font-weight:800;margin:0 0 14px;text-transform:uppercase}
+h1{
+  font-family:var(--serif);font-size:clamp(38px,5.4vw,68px);line-height:1.17;
+  letter-spacing:-.03em;margin:0 0 22px;font-weight:800;
+}
+h1 .accent{color:var(--orange)}
+.lede{font-size:18px;color:var(--ink-soft);max-width:680px;margin:0 0 22px;line-height:1.85}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:99px;font-size:12px;font-weight:700;border:1px solid transparent}
+.tag.orange{background:var(--orange-soft);color:#9e431e;border-color:#f0c9b4}
+.tag.teal{background:var(--teal-soft);color:#0d5d52;border-color:#bfe3da}
+.tag.blue{background:var(--blue-soft);color:#25496f;border-color:#cadcee}
+.tag.gold{background:var(--gold-soft);color:#7b5815;border-color:#ead8aa}
+.verdict{
+  background:var(--ink);color:#f9f4e9;border-radius:26px;padding:26px 26px 24px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.verdict:after{
+  content:"";position:absolute;width:190px;height:190px;border-radius:50%;
+  right:-80px;top:-90px;background:radial-gradient(circle,rgba(207,95,47,.55),transparent 68%);
+}
+.verdict .kicker{font-size:11px;letter-spacing:.15em;color:#f0ad80;margin:0 0 12px;font-weight:800}
+.verdict h2{font-family:var(--serif);font-size:24px;line-height:1.45;margin:0 0 16px;font-weight:700}
+.verdict ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+.verdict li{font-size:14px;line-height:1.68;color:#e7e0d3;padding-left:17px;position:relative}
+.verdict li:before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--orange)}
+.verdict .foot{margin:18px 0 0;padding-top:13px;border-top:1px solid rgba(255,255,255,.14);font-size:12px;color:#bdb4a4}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 50px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:19px 20px 17px;box-shadow:0 5px 20px rgba(44,34,20,.04)}
+.stat .num{font-family:var(--serif);font-size:36px;line-height:1;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
+.stat .num small{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0;color:var(--ink-soft);margin-left:3px}
+.stat .label{font-size:13px;color:var(--ink-soft);line-height:1.55}
+.stat .src{font-size:11px;color:#8b8172;margin-top:7px}
+.stat.o .num{color:var(--orange)} .stat.t .num{color:var(--teal)} .stat.b .num{color:var(--blue)} .stat.g .num{color:var(--gold)}
+.section{padding:16px 0 54px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px}
+.section-head .left{display:flex;align-items:center;gap:14px}
+.sec-no{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+  background:var(--ink);color:#fff;font-size:12px;font-weight:800;
+}
+.section h2{font-family:var(--serif);font-size:clamp(25px,3.1vw,38px);line-height:1.3;margin:0;letter-spacing:-.02em}
+.section-head .aside{font-size:13px;color:var(--ink-soft);max-width:390px;line-height:1.65;text-align:right}
+.lead{font-size:16px;color:var(--ink-soft);max-width:900px;margin:0 0 22px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 20px;box-shadow:0 7px 24px rgba(44,34,20,.045)}
+.card h3{font-family:var(--serif);font-size:20px;line-height:1.4;margin:0 0 10px}
+.card p{margin:0;font-size:14px;color:var(--ink-soft);line-height:1.8}
+.card .mini-label{font-size:11px;font-weight:800;letter-spacing:.12em;color:#8e7b63;margin:0 0 9px}
+.card .big{font-family:var(--serif);font-size:28px;color:var(--orange);font-weight:800;line-height:1.2;margin:2px 0 8px}
+.quote{
+  background:linear-gradient(135deg,#1c2732,#263644);color:#f8f2e7;border-radius:22px;
+  padding:28px 30px;margin:20px 0 4px;box-shadow:var(--shadow);
+}
+.quote p{font-family:var(--serif);font-size:clamp(20px,2.5vw,29px);line-height:1.55;margin:0 0 12px;font-weight:700}
+.quote span{font-size:12px;color:#bcb3a4}
+.route-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.route{border-radius:24px;padding:24px;border:1px solid var(--line);background:var(--white);box-shadow:var(--shadow)}
+.route.rod{border-top:5px solid var(--orange)}
+.route.fbr{border-top:5px solid var(--teal)}
+.route-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:4px}
+.route h3{font-family:var(--serif);font-size:24px;margin:0;line-height:1.35}
+.route .sub{font-size:12px;color:#8a7d6b;letter-spacing:.04em}
+.route .unit{font-size:12px;color:#8a7d6b;white-space:nowrap;padding-top:5px}
+.level-row{display:grid;grid-template-columns:78px 1fr 76px;gap:11px;align-items:center;margin:15px 0 0}
+.level-row .name{font-size:13px;font-weight:700;color:var(--ink)}
+.level-row .name small{display:block;font-weight:500;font-size:11px;color:#8d8170;line-height:1.4}
+.bar{height:13px;background:#efe8dc;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px}
+.rod .bar i{background:linear-gradient(90deg,#e2895c,#cf5f2f)}
+.fbr .bar i{background:linear-gradient(90deg,#60b8a8,#1c7a6c)}
+.level-row strong{font-size:17px;text-align:right;white-space:nowrap}
+.route-note{font-size:12px;color:#817664;line-height:1.65;margin:16px 0 0;padding-top:13px;border-top:1px dashed var(--line)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 22px}
+.rule{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:13px;background:var(--white);border:1px solid var(--line);font-size:13px;font-weight:700}
+.rule b{font-family:var(--serif);color:var(--orange);font-size:15px}
+.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mini-note{border-radius:18px;padding:18px 18px 16px;background:rgba(255,253,248,.72);border:1px solid var(--line)}
+.mini-note .n{font-size:11px;letter-spacing:.12em;font-weight:800;color:var(--orange);margin-bottom:5px}
+.mini-note h4{font-size:15px;margin:0 0 7px;line-height:1.45}
+.mini-note p{font-size:13px;color:var(--ink-soft);line-height:1.72;margin:0}
+.calc{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px 26px;box-shadow:var(--shadow)}
+.calc-top{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.calc h3{font-family:var(--serif);font-size:24px;margin:0 0 5px}
+.calc .sub{font-size:13px;color:var(--ink-soft);margin:0}
+.seg{display:inline-flex;padding:4px;border-radius:99px;background:#efe7da;gap:2px}
+.seg button{border:0;background:transparent;color:var(--ink-soft);border-radius:99px;padding:7px 14px;font:700 13px var(--sans);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:0 3px 8px rgba(28,39,50,.2)}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:18px;margin:22px 0 16px;align-items:stretch}
+.calc-box{border-radius:16px;background:#f8f3e9;padding:16px 17px;border:1px solid #e7dccb}
+.calc-box .t{font-size:12px;color:#857966;margin-bottom:5px}
+.calc-box .v{font-family:var(--serif);font-size:36px;font-weight:800;line-height:1.1;color:var(--orange)}
+.calc-box .v small{font-size:14px;font-family:var(--sans);color:var(--ink-soft);font-weight:600}
+.calc-box .d{font-size:12px;color:var(--ink-soft);line-height:1.6;margin-top:7px}
+.calc-box.note .v{font-size:20px;color:var(--ink);line-height:1.5}
+.calc-box.note .v em{font-style:normal;color:var(--teal)}
+.track{position:relative;height:20px;border-radius:99px;background:#eee5d7;margin:12px 0 8px;overflow:hidden}
+.track i{display:block;height:100%;width:25%;border-radius:99px;background:linear-gradient(90deg,#e28556,#cf5f2f);transition:width .3s ease}
+.track-label{display:flex;justify-content:space-between;font-size:11px;color:#897c68}
+.fine{font-size:11.5px;color:#8a7e6d;line-height:1.7;margin:13px 0 0}
+.big-callout{display:flex;gap:16px;align-items:flex-start;margin:16px 0 0;padding:17px 19px;border-radius:15px;background:var(--orange-soft);border:1px solid #efcbb6}
+.big-callout .mark{font-family:var(--serif);font-weight:800;font-size:25px;color:var(--orange);line-height:1}
+.big-callout p{font-size:13.5px;margin:0;color:#6e3f29;line-height:1.8}
+.meter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 0}
+.meter{background:rgba(255,253,248,.75);border:1px solid var(--line);border-radius:15px;padding:14px 14px 13px}
+.meter .pct{font-family:var(--serif);font-size:25px;font-weight:800;color:var(--teal);line-height:1.2}
+.meter .who{font-size:12px;font-weight:700;margin:3px 0 4px}
+.meter .what{font-size:11.5px;color:var(--ink-soft);line-height:1.65}
+.dispute{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:20px;align-items:start}
+.dispute-box{border-radius:18px;border:1px solid var(--line);background:rgba(255,253,248,.72);padding:19px 20px}
+.dispute-box h3{font-family:var(--serif);font-size:20px;margin:0 0 10px}
+.dispute-box p{font-size:13px;color:var(--ink-soft);line-height:1.78;margin:0 0 8px}
+.dispute-box p:last-child{margin-bottom:0}
+.dispute-box strong{color:var(--ink)}
+.company-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.company{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:22px 22px 20px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.company:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--line)}
+.company.tongwei:before{background:var(--orange)} .company.quan:before{background:var(--blue)} .company.gcl:before{background:var(--teal)} .company.xinte:before{background:var(--gold)}
+.company-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:6px}
+.company h3{font-family:var(--serif);font-size:25px;margin:0;line-height:1.25}
+.company .code{font-size:11px;color:#8c7f6d;letter-spacing:.04em;margin-top:3px}
+.route-pill{display:inline-block;padding:3px 8px;border-radius:6px;font-size:11px;font-weight:700;margin-bottom:7px}
+.route-pill.rod{background:var(--orange-soft);color:#9f431d}
+.route-pill.fbr{background:var(--teal-soft);color:#0f6155}
+.badge{flex:0 0 auto;font-size:11px;font-weight:800;border-radius:99px;padding:5px 9px;white-space:nowrap}
+.badge.good{background:#dff1ec;color:#0c6759;border:1px solid #b8e1d7}
+.badge.warn{background:#f5ebd2;color:#765513;border:1px solid #ead8aa}
+.badge.neutral{background:#eef0f3;color:#51606e;border:1px solid #d9dee4}
+.company .summary{font-size:13px;color:var(--ink-soft);line-height:1.75;margin:0 0 13px}
+.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0 0 12px}
+.metric{background:#f8f4ec;border:1px solid #ebe2d4;border-radius:11px;padding:9px 10px}
+.metric .mt{font-size:10.5px;color:#897d6b;line-height:1.4}
+.metric .mv{font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.5;margin-top:2px}
+.metric .mv small{font-weight:500;font-size:11px;color:var(--ink-soft)}
+.company .view{font-size:12.5px;line-height:1.72;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px;margin:0}
+.company .view b{color:var(--ink)}
+.company-foot{margin-top:16px;padding:17px 20px;border-radius:16px;background:rgba(255,253,248,.72);border:1px solid var(--line);display:flex;gap:15px;align-items:flex-start}
+.company-foot .sym{font-family:var(--serif);font-size:28px;color:var(--orange);line-height:1}
+.company-foot p{margin:0;font-size:13px;color:var(--ink-soft);line-height:1.75}
+.report-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.report{background:rgba(255,253,248,.76);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px}
+.report .r-top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;margin-bottom:7px}
+.report .r-date{font-size:11px;color:#978973;letter-spacing:.03em}
+.report h3{font-size:15px;line-height:1.45;margin:0 0 3px}
+.report .org{font-size:11.5px;color:var(--orange);font-weight:700;margin-bottom:8px}
+.report p{font-size:12.5px;color:var(--ink-soft);line-height:1.75;margin:0}
+.ev{font-size:10px;font-weight:800;border-radius:99px;padding:3px 7px;white-space:nowrap}
+.ev.hi{background:#dff1ec;color:#0d6558} .ev.mid{background:#e4edf5;color:#285176} .ev.lo{background:#f5ebd2;color:#755411}
+.chain{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;align-items:stretch;margin:10px 0 24px}
+.chain .step{position:relative;background:var(--ink);color:#f7f1e6;border-radius:16px;padding:16px 15px}
+.chain .step:not(:last-child):after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:var(--paper);color:var(--orange);display:grid;place-items:center;font-weight:800;font-size:14px;z-index:2}
+.chain .step .st{font-size:10px;letter-spacing:.1em;color:#e3a179;font-weight:800;margin-bottom:5px}
+.chain .step h4{font-family:var(--serif);font-size:17px;line-height:1.4;margin:0 0 6px}
+.chain .step p{font-size:11.5px;line-height:1.65;color:#cfc7b9;margin:0}
+.interpret{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.interpret .box{padding:19px 20px;border-radius:18px;border:1px solid var(--line);background:rgba(255,253,248,.7)}
+.interpret h3{font-family:var(--serif);font-size:20px;margin:0 0 9px}
+.interpret p{font-size:13px;color:var(--ink-soft);line-height:1.78;margin:0 0 7px}
+.interpret p:last-child{margin-bottom:0}
+.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 24px;margin-top:4px}
+.check{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
+.check .box{width:16px;height:16px;border:1.5px solid #b7a88f;border-radius:5px;flex:0 0 auto;margin-top:4px;background:rgba(255,253,248,.5)}
+.check b{font-size:13px;display:block;margin-bottom:2px}
+.check span{font-size:12px;color:var(--ink-soft);line-height:1.65}
+.signal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.signal .sig{padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(255,253,248,.7);font-size:12.5px;line-height:1.7;color:var(--ink-soft)}
+.signal .sig b{color:var(--ink)}
+.sources{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.source{display:flex;gap:9px;align-items:flex-start;font-size:12px;line-height:1.7;padding:9px 0;border-bottom:1px dashed var(--line);color:var(--ink-soft)}
+.source .s-tag{flex:0 0 auto;font-size:10px;font-weight:800;color:#8e7f69;min-width:40px;padding-top:2px}
+.source a{font-weight:700}
+.footer-note{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:11.5px;color:#8a7e6d;line-height:1.8}
+.legend{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 20px}
+.legend span{font-size:11px;padding:4px 9px;border-radius:99px;background:rgba(255,253,248,.75);border:1px solid var(--line);color:var(--ink-soft)}
+@media(max-width:920px){
+  .hero{grid-template-columns:1fr;gap:26px;padding-top:42px}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid-3,.report-grid{grid-template-columns:1fr 1fr}
+  .note-grid{grid-template-columns:1fr 1fr}
+  .calc-grid{grid-template-columns:1fr 1fr}
+  .calc-box.note{grid-column:1/-1}
+  .meter-grid{grid-template-columns:1fr 1fr}
+  .chain{grid-template-columns:1fr 1fr}
+  .chain .step:not(:last-child):after{display:none}
+  .section-head{display:block}
+  .section-head .aside{text-align:left;margin-top:10px;max-width:none}
+}
+@media(max-width:700px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .topbar-inner{padding:10px 16px}
+  .brand span:last-child{font-size:13px}
+  h1{font-size:38px}
+  .lede{font-size:16px}
+  .route-grid,.grid-3,.grid-2,.company-grid,.report-grid,.note-grid,.dispute,.interpret,.signal,.sources{grid-template-columns:1fr}
+  .rules{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:9px}
+  .stat{padding:15px 14px}.stat .num{font-size:30px}.stat .label{font-size:12px}
+  .calc{padding:18px 16px}
+  .calc-grid{grid-template-columns:1fr}
+  .calc-box.note{grid-column:auto}
+  .meter-grid{grid-template-columns:1fr 1fr}
+  .chain{grid-template-columns:1fr}
+  .checklist{grid-template-columns:1fr}
+  .hero{padding-top:32px}
+  .verdict{padding:22px 20px}
+}
+@media print{
+  .topbar{position:static}
+  body{background:#fff}
+  .card,.company,.calc,.report,.note,.verdict{box-shadow:none}
+  nav{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="回到顶部">
+      <span class="brand-mark">硅</span>
+      <span>光伏政策研究 · 能耗新标专报</span>
+    </a>
+    <nav aria-label="报告目录">
+      <a href="#conclusions">结论</a>
+      <a href="#standard">红线</a>
+      <a href="#capacity">产能测算</a>
+      <a href="#companies">公司对照</a>
+      <a href="#reports">机构研判</a>
+      <a href="#transmission">传导与跟踪</a>
+      <a href="#sources">来源</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Policy Brief · GB 29447-2026 · 2026.12.30</p>
+      <h1>多晶硅能耗新国标：<br><span class="accent">一条红线，</span><br><span class="accent">能清掉多少产能？</span></h1>
+      <p class="lede">2027 年 1 月 1 日，多晶硅能耗限额将从“标准文本”走进“合规检查”。市场在谈“淘汰 25%—30% 产能”，但产能、产量、开工率和企业达标率，说的并不是同一件事。</p>
+      <div class="tags">
+        <span class="tag orange">强制性国家标准</span>
+        <span class="tag teal">棒状硅 3 级 ≤ 6.3 kgce/kg</span>
+        <span class="tag gold">颗粒硅 3 级 ≤ 4.6 kgce/kg</span>
+        <span class="tag blue">数据截至 2026-12-30</span>
+      </div>
+    </div>
+    <aside class="verdict">
+      <p class="kicker">30 秒结论</p>
+      <h2>短期看“停产产能”，<br>中期看“成本曲线”。</h2>
+      <ul>
+        <li><strong>不是产量打七五折。</strong>25%—30% 主要描述名义产能；按 2026 年 38.5% 的平均开工率静态折算，对应产量影响要小得多。</li>
+        <li><strong>谁最难受？</strong>老旧、高耗能、低负荷的棒状硅产线，以及缺少资金做技改的二三线企业；颗粒硅和低能耗龙头的相对优势会放大。</li>
+        <li><strong>没有公开“名单”。</strong>标准文本没有逐企关停条款，公开资料也没有企业级综合能耗明细；目前只有通威、协鑫明确对外表示产能符合标准。</li>
+      </ul>
+      <p class="foot">本报告把“标准条文 / 公司披露 / 机构测算 / 市场观点”分开标注。</p>
+    </aside>
+  </section>
+
+  <section class="stats" aria-label="关键数字">
+    <div class="stat o"><div class="num">6.3<small>kgce/kg</small></div><div class="label">棒状硅 3 级限额<br>现有企业准入底线</div><div class="src">GB 29447-2026 表 1</div></div>
+    <div class="stat t"><div class="num">4.6<small>kgce/kg</small></div><div class="label">颗粒硅 3 级限额<br>比棒状硅 3 级低 1.7</div><div class="src">GB 29447-2026 表 1</div></div>
+    <div class="stat b"><div class="num">25%</div><div class="label">低效多晶硅产能占比<br>“满产情况下”测算</div><div class="src">中国电子技术标准化研究院</div></div>
+    <div class="stat g"><div class="num">38.52%<small></small></div><div class="label">2026 年行业平均开工率<br>122.93 / 319.1 万吨</div><div class="src">中信建投期货，证券时报 2026-12-20</div></div>
+  </section>
+
+  <section class="section" id="conclusions">
+    <div class="section-head">
+      <div class="left"><span class="sec-no">01</span><h2>先看结论</h2></div>
+      <div class="aside">把所有“产能退出”数字先放回它们的口径里，很多争论会变得清楚。</div>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <p class="mini-label">影响一 · 短期供给</p>
+        <h3>清退的，可能多是<br>“本来就不产”的产能</h3>
+        <p>2026 年底中国多晶硅名义产能约 319.1 万吨，但全年产量约 122.93 万吨，开工率只有 38.52%。被标准挡在门外的，如果大多是已停产/低负荷产线，对当期有效供给的冲击会比“25%”的直觉小。</p>
+      </article>
+      <article class="card">
+        <p class="mini-label">影响二 · 中期格局</p>
+        <h3>真正的变化：<br>供给弹性被锁住</h3>
+        <p>现有产能要达 3 级，新建/改扩建要达 2 级。标准抬高的是新增门槛和存量合规成本；同时，核算边界把外购半成品、外包工序和蒸汽/氢气折算纳入，旧产线的“账面达标”空间收窄。</p>
+      </article>
+      <article class="card">
+        <p class="mini-label">影响三 · 结构分化</p>
+        <h3>颗粒硅与低能耗龙头<br>获得相对优势</h3>
+        <p>棒状硅 3 级是 6.3，颗粒硅 3 级是 4.6。协鑫已明确表示其颗粒硅产能 100% 符合标准；通威也表示全部多晶硅产能满足新标。成本曲线和合规成本会进一步向头部集中。</p>
+      </article>
+    </div>
+    <div class="quote">
+      <p>“25%—30%”是产能出清的<b>名义口径</b>；“38.5%”的开工率决定了它离<b>产量冲击</b>有多远。</p>
+      <span>── 读法：先问分母是“名义产能”还是“在产有效产能”，再问清退对象是不是已经在停产。</span>
+    </div>
+  </section>
+
+  <section class="section" id="standard">
+    <div class="section-head">
+      <div class="left"><span class="sec-no">02</span><h2>红线到底是什么</h2></div>
+      <div class="aside">GB 29447-2026《硅多晶和锗单位产品能源消耗限额》<br>2026-06-27 发布 · 2027-01-01 实施</div>
+    </div>
+    <p class="lead">标准把多晶硅分成两条工艺路线，各自设 1 级、2 级、3 级。1 级是标杆水平，3 级是现有企业必须达到的准入底线；新建或改扩建项目要达到更严格的 2 级。</p>
+    <div class="route-grid">
+      <article class="route rod">
+        <div class="route-head"><div><h3>三氯氢硅法 · 棒状硅</h3><div class="sub">改良西门子法 / 现有主流存量路线</div></div><div class="unit">单位：kgce/kg-Si</div></div>
+        <div class="level-row"><div class="name">1 级<small>标杆</small></div><div class="bar"><i style="width:79.4%"></i></div><strong>≤ 5.0</strong></div>
+        <div class="level-row"><div class="name">2 级<small>新建门槛</small></div><div class="bar"><i style="width:87.3%"></i></div><strong>≤ 5.5</strong></div>
+        <div class="level-row"><div class="name">3 级<small>存量底线</small></div><div class="bar"><i style="width:100%"></i></div><strong>≤ 6.3</strong></div>
+        <p class="route-note">终稿相比 2025 年 9 月征求意见稿收紧：棒状硅 3 级由 6.4 → 6.3。⚠ 索比文章的旧口径把颗粒硅 3 级写成 5.0，正式标准是 <b>4.6</b>，不要混用。</p>
+      </article>
+      <article class="route fbr">
+        <div class="route-head"><div><h3>硅烷流化床法 · 颗粒硅</h3><div class="sub">FBR / 协鑫等企业的差异化路线</div></div><div class="unit">单位：kgce/kg-Si</div></div>
+        <div class="level-row"><div class="name">1 级<small>标杆</small></div><div class="bar"><i style="width:78.3%"></i></div><strong>≤ 3.6</strong></div>
+        <div class="level-row"><div class="name">2 级<small>新建门槛</small></div><div class="bar"><i style="width:87.0%"></i></div><strong>≤ 4.0</strong></div>
+        <div class="level-row"><div class="name">3 级<small>存量底线</small></div><div class="bar"><i style="width:100%"></i></div><strong>≤ 4.6</strong></div>
+        <p class="route-note">颗粒硅的 3 级线比棒状硅的 1 级线（5.0）还低。协鑫称其颗粒硅产能 100% 符合标准——这是公司口径，不是第三方逐条核验。</p>
+      </article>
+    </div>
+    <div class="rules">
+      <div class="rule"><b>现有企业</b> 执行 3 级限额</div>
+      <div class="rule"><b>新建 / 改扩建</b> 执行 2 级限额</div>
+      <div class="rule"><b>实施日</b> 2027 年 1 月 1 日</div>
+    </div>
+    <div class="note-grid">
+      <div class="mini-note">
+        <div class="n">NOTE 01</div>
+        <h4>综合能耗 ≠ 电耗</h4>
+        <p>6.3 kgce/kg 按标准附录 A 的电力当量值（0.1229 kgce/kWh）约等于 51.3 kWh/kg 的纯电当量。这只是换算锚点；真实综合能耗还包括蒸汽、氢气等。企业公告里的“还原电耗 38/40 kWh/kg”是工序电耗，不能直接拿来判定是否达标。</p>
+      </div>
+      <div class="mini-note">
+        <div class="n">NOTE 02</div>
+        <h4>强制性标准，<br>不等于“自动关停”</h4>
+        <p>标准正文规定限额等级和“须符合”的要求，没有列出逐企整改期限、处罚或关停名单。实际执行要通过节能监察、限期整改和配套法规；地方执行力度、技改空间和过渡安排，是影响出清节奏的关键变量。</p>
+      </div>
+      <div class="mini-note">
+        <div class="n">NOTE 03</div>
+        <h4>0.1 kgce 只是表面，<br>核算边界才是重点</h4>
+        <p>6.4 → 6.3 的电力当量只差约 0.814 kWh/kg，不到 1 度电。索比指出，真正让部分旧产线难受的是核算范围收紧：外购半成品、外包工序纳入，蒸汽/氢气等副产品折算标准化，过去靠“账面处理”达标的路径被封堵。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="capacity">
+    <div class="section-head">
+      <div class="left"><span class="sec-no">03</span><h2>到底能限制多少产能、多少产量？</h2></div>
+      <div class="aside">结论：产能口径约 51—96 万吨；按 38.5% 开工率静态折算，年化产量约 20—37 万吨。实际还可能更低。</div>
+    </div>
+    <div class="calc">
+      <div class="calc-top">
+        <div><h3>把“出清比例”翻译成吨</h3><p class="sub">切换机构口径，看看对应的名义产能/静态产量是多少。</p></div>
+        <div class="seg" role="group" aria-label="选择产能测算口径">
+          <button type="button" data-cap="51" data-out="19.6" data-note="上海钢联（基于征求意见稿口径）" data-desc="原文口径：至少 15% 的存量多晶硅产能、涉及产能超 51 万吨。这里直接采用 51 万吨，不按 319.1×15% 重新计算。" aria-pressed="false">≥15%</button>
+          <button type="button" data-cap="79.8" data-out="30.7" data-note="中国电子技术标准化研究院（满产情况下）" data-desc="原文口径：满产情况下，新标有望推动约 25% 的多晶硅落后产能出清。" aria-pressed="true">25%</button>
+          <button type="button" data-cap="95.7" data-out="36.9" data-note="SMM（光伏总产能口径）" data-desc="原文口径：预计淘汰光伏总产能约 30%，但包含未实际运营产能，在产淘汰率不确定。" aria-pressed="false">30%</button>
+        </div>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-box"><div class="t">对应名义产能</div><div class="v"><span id="capNum">79.8</span><small> 万吨</small></div><div class="d" id="capDesc">中国电子技术标准化研究院：满产情况下约 25% 的低效多晶硅产能。</div></div>
+        <div class="calc-box"><div class="t">静态折算年化产量</div><div class="v"><span id="outNum">30.7</span><small> 万吨 / 年</small></div><div class="d">按 2026 年行业平均开工率 38.52% 折算。不是预测；若清退对象本来就在停产，实际损失更小。</div></div>
+        <div class="calc-box note"><div class="t">对照 2026 年实际产量</div><div class="v"><em>122.93</em> 万吨 <span style="font-size:13px;color:#8b7e6b">（开工率 38.52%）</span></div><div class="d">2026 年底名义产能 319.1 万吨。2027 年中国产量预测 111.69 万吨（中信建投期货）并未按 25% 机械扣减。</div></div>
+      </div>
+      <div class="track"><i id="capBar" style="width:25%"></i></div>
+      <div class="track-label"><span>0</span><span id="capBase">当前口径：<b>79.8</b> 万吨 / 名义产能 319.1 万吨</span><span>319.1 万吨</span></div>
+      <p class="fine">注：51 万吨、79.8 万吨、95.7 万吨分别来自不同机构口径（含全部光伏产能/仅多晶硅、满产/含闲置），不是同一数列的三个点。静态产量 = 名义产能 × 2026 年行业平均开工率 38.52%，仅用于说明“产能≠产量”，不是机构预测。</p>
+      <div class="big-callout"><div class="mark">≠</div><p><b>产能出清，不等于产量同比例下降。</b>2026 年多晶硅行业开工率只有 38.52%；如果被清退的主要是已停产、低负荷的“僵尸产能”，其对当期供给的边际影响会远小于产能占比。反过来，如果后续执法把在产的高耗能产能也纳入整改，供给收缩才会更实。</p></div>
+    </div>
+
+    <div class="dispute">
+      <div class="dispute-box">
+        <h3>“45% 达标率”与“25% 出清”，为什么差这么远？</h3>
+        <p>交银国际 2026-07-22 研报引用硅业分会此前统计称：棒状硅产量中，综合能耗在 <strong>6.3—6.4 kgce/kg</strong> 的占比约 <strong>38%</strong>，<strong>6.3 以下仅约 45%</strong>，暗示大量产量卡在临界线附近。该行据此认为终稿收紧将加速出清，并预计有效产能有望降至 <strong>200 万吨以下</strong>。</p>
+        <p>但界面新闻 2026-07-24 采访 SMM 光伏首席分析师史真伟时，得到的解释是：<strong>45% 是按全部建成的名义产能估算</strong>，不同机构的统计分母不同；索比 7 月 27 日文章也质疑“从 84% 骤降至 45%”的说法，认为 0.1 kgce 的变化不足以造成近 40% 产能“瞬间淘汰”，真正起作用的是核算边界收紧。</p>
+        <p><strong>读法：</strong>45% 是“达标率/产量或名义产能占比”的市场测算，不是官方公布的“淘汰率/关停名单”。把它直接当成“近半数企业要关停”，属于把分母和口径混在一起。</p>
+      </div>
+      <div>
+        <div class="dispute-box">
+          <h3>几种口径放一起看</h3>
+          <p><strong>25%</strong> 电子技术标准化研究院：满产情况下低效多晶硅产能。</p>
+          <p><strong>≥15%（超 51 万吨）</strong> 上海钢联：征求意见稿口径，至少。</p>
+          <p><strong>20%—30%</strong> 大全能源副总裁钱程：分阶段逐步出清；有效产能回落到 200—240 万吨。</p>
+          <p><strong>约 30%</strong> SMM / 索比：行业研判，含未运营产能或高耗能低效产能，不是官方数字。</p>
+        </div>
+        <div class="company-foot" style="margin-top:12px">
+          <div class="sym">!</div>
+          <p>这些数字的差异，主要来自三个问题：<b>分母是名义产能还是有效产能？清退对象是否已停产？是否包含技改后可继续生产的产线？</b>把这三件事说清楚，比争论“到底是 25% 还是 30%”更重要。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="companies">
+    <div class="section-head">
+      <div class="left"><span class="sec-no">04</span><h2>上市公司：谁确认了，谁没披露？</h2></div>
+      <div class="aside">数据期：2026 年半年报为主；新特能源为 2025 年报（2026 中报仅定性披露）。</div>
+    </div>
+    <p class="lead">公开信息里，只有通威和协鑫明确对外表示产能符合新标；大全、新特没有披露可比的综合能耗绝对值。成本、电耗、开工率都是线索，但不能代替“是否超标”的实测结论。</p>
+    <div class="company-grid">
+      <article class="company tongwei">
+        <div class="company-head">
+          <div><span class="route-pill rod">棒状硅为主</span><h3>通威股份</h3><div class="code">600438.SH · 2026 年半年报（2026-08-26）</div></div>
+          <span class="badge good">明确合规</span>
+        </div>
+        <p class="summary">公司称“多晶硅业务全部产能均满足新颁布的《硅多晶和锗单位产品能源消耗限额》综合能耗标准”。这是目前 A 股龙头中表述最明确的一家。</p>
+        <div class="metrics">
+          <div class="metric"><div class="mt">2026H1 高纯晶硅出货</div><div class="mv">15.53 万吨</div></div>
+          <div class="metric"><div class="mt">2025 年高纯晶硅产量</div><div class="mv">46.54 万吨</div></div>
+          <div class="metric"><div class="mt">能耗数值披露</div><div class="mv">未披露绝对值</div></div>
+          <div class="metric"><div class="mt">2026H1 降耗动作</div><div class="mv">24 项专项攻关</div></div>
+        </div>
+        <p class="view"><b>怎么看：</b>公司直接给出“全部产能满足新标”的结论，是四家中合规信号最强的。但它没有给出各基地 kgce/kg 实测值；2025 年披露的还原电耗 &lt;40 kWh/kg、硅耗 1.03 kg/kg 等是工艺指标，不能与 6.3 kgce/kg 直接对照。</p>
+      </article>
+
+      <article class="company gcl">
+        <div class="company-head">
+          <div><span class="route-pill fbr">颗粒硅 / FBR</span><h3>协鑫科技</h3><div class="code">03800.HK · 2026 年中期报告</div></div>
+          <span class="badge good">公司称 100% 符合</span>
+        </div>
+        <p class="summary">公司在界面新闻采访中回应：颗粒硅产能 <strong>100% 符合</strong>标准要求，并称“颗粒硅 3 级能耗指标远超三氯氢硅法 1 级标准”。颗粒硅本身就是新标下能耗最低的路线。</p>
+        <div class="metrics">
+          <div class="metric"><div class="mt">2026H1 颗粒硅产能</div><div class="mv">48 万吨</div></div>
+          <div class="metric"><div class="mt">2026H1 现金成本</div><div class="mv">25.23 元/kg</div></div>
+          <div class="metric"><div class="mt">2026H1 平均售价</div><div class="mv">31.97 元/kg</div></div>
+          <div class="metric"><div class="mt">按产量计市占率</div><div class="mv">23.12%</div></div>
+        </div>
+        <p class="view"><b>怎么看：</b>路线优势最突出：颗粒硅 3 级 4.6，比棒状硅 3 级 6.3 低 1.7 kgce/kg。公司未在中期报告中披露综合电耗绝对值；“100% 符合”是公司口径。交银国际将其列为新标下首选标的，属于券商观点。</p>
+      </article>
+
+      <article class="company quan">
+        <div class="company-head">
+          <div><span class="route-pill rod">棒状硅 / 改良西门子</span><h3>大全能源</h3><div class="code">688303.SH · 2026 年半年报</div></div>
+          <span class="badge warn">未披露综合能耗</span>
+        </div>
+        <p class="summary">2026H1 产量大幅回升、但销量下降，单位成本仍显著高于现金成本；公司未披露可与新标直接对应的综合能耗绝对值或分基地数据。</p>
+        <div class="metrics">
+          <div class="metric"><div class="mt">2026H1 多晶硅产量</div><div class="mv">87,077 吨 <small>+71.3%</small></div></div>
+          <div class="metric"><div class="mt">2026H1 多晶硅销量</div><div class="mv">19,672 吨 <small>-57.4%</small></div></div>
+          <div class="metric"><div class="mt">2026H1 现金成本</div><div class="mv">34.75 元/kg</div></div>
+          <div class="metric"><div class="mt">2026H1 单位售价</div><div class="mv">30.63 元/kg</div></div>
+        </div>
+        <p class="view"><b>怎么看：</b>公司披露的现金成本从 2025H1 的 37.66 降到 34.75 元/kg；媒体引述公司人士谈“头部企业单位电耗已降至 48 kWh/kg 以下”、大全还原电耗 38 kWh/kg——注意这是电耗/工序指标，不是综合能耗。半年报摘要提到综合能耗同比下降，但未给出绝对值，无法据此确认是否达标。</p>
+      </article>
+
+      <article class="company xinte">
+        <div class="company-head">
+          <div><span class="route-pill rod">棒状硅</span><h3>新特能源</h3><div class="code">01799.HK · 2025 年报 / 2026 中报</div></div>
+          <span class="badge neutral">只有定性披露</span>
+        </div>
+        <p class="summary">2025 年产量接近腰斩、开工率约 37%，毛利率深度为负；2026 年中报只称“能耗水平持续优化”，没有给出综合能耗数值或达标结论。</p>
+        <div class="metrics">
+          <div class="metric"><div class="mt">2025 年多晶硅产量</div><div class="mv">9.64 万吨 <small>-51%</small></div></div>
+          <div class="metric"><div class="mt">2025 年估算开工率</div><div class="mv">约 37%</div></div>
+          <div class="metric"><div class="mt">2025 年单位销售成本</div><div class="mv">44.9 元/kg <small>券商估算</small></div></div>
+          <div class="metric"><div class="mt">2025 年估算现金成本</div><div class="mv">36.4 元/kg <small>券商估算</small></div></div>
+        </div>
+        <p class="view"><b>怎么看：</b>成本高、开工率低，是二线棒状硅的压力画像；但“成本高”不等于“能耗超标”——电价、开工率、折旧都会影响成本。2026 中报仅提“实现产品质量稳定性及能耗水平持续优化”“综合能耗降低”，没有绝对值，也没有“全部产能达标”的表述。</p>
+      </article>
+    </div>
+    <div class="company-foot">
+      <div class="sym">⌕</div>
+      <p><b>本报告不列“超标/关停名单”。</b>公开资料没有逐企业、逐基地的综合能耗实测数据；在缺少企业公告、地方节能监察结果或第三方核验的情况下，把某家公司直接标成“超标”不严谨。能说的是：通威、协鑫明确合规；大全、新特的综合能耗未披露；东方希望、亚洲硅业未上市或数据口径不一致，未纳入主表。</p>
+    </div>
+  </section>
+
+  <section class="section" id="reports">
+    <div class="section-head">
+      <div class="left"><span class="sec-no">05</span><h2>机构都怎么判断</h2></div>
+      <div class="aside">同一件事，官方研究机构、期货/券商、产业媒体给出的答案并不完全一样。</div>
+    </div>
+    <div class="legend">
+      <span>证据等级：一手 = 标准原文/公司公告</span><span>公司/媒体 = 直接受访或报道</span><span>机构测算 = 研究机构/券商模型</span><span>观点 = 分析师或行业人士判断</span>
+    </div>
+    <div class="report-grid">
+      <article class="report">
+        <div class="r-top"><span class="r-date">2026-12-30</span><span class="ev hi">机构测算</span></div>
+        <h3>官方研究院：满产下 25% 多晶硅产能</h3>
+        <div class="org">中国电子技术标准化研究院 · 裴会川</div>
+        <p>在 2026 光伏行业年度大会上测算：新标有望推动多晶硅约 <strong>25%</strong>、单晶硅约 30%、组件约 20% 的落后产能出清（满产情况下）。这是目前最常被引用的“25%”出处，但要连同“满产情况下”一起读。</p>
+      </article>
+      <article class="report">
+        <div class="r-top"><span class="r-date">2026-12-20</span><span class="ev mid">券商研报</span></div>
+        <h3>中信建投期货：清退的多是已停产产能</h3>
+        <div class="org">中信建投期货 · 刘佳琦团队</div>
+        <p>截至 2026 年底名义产能 <strong>319.1 万吨</strong>、2026 年产量 <strong>122.93 万吨</strong>、开工率 <strong>38.52%</strong>；拟出清产能中已停产占比大，对有效供给难构成实质影响。预计 2027 年中国产量约 111.69 万吨。</p>
+      </article>
+      <article class="report">
+        <div class="r-top"><span class="r-date">2026-09-14</span><span class="ev mid">券商专题</span></div>
+        <h3>华泰期货：不改变成本驱动的市场出清</h3>
+        <div class="org">华泰期货 · 光伏能耗政策报告</div>
+        <p>标准新增量是把超线老产能的“季节性停产”变为永久退出，但行政淘汰对象多半已停产；<strong>2020 年前建成产能约 50—60 万吨</strong>，超线者更小且大多已停产。报告称即使出清 100 万吨仍显过剩，短期价格区间约 33—40.7 元/kg（报告假设）。</p>
+      </article>
+      <article class="report">
+        <div class="r-top"><span class="r-date">2026-07-22</span><span class="ev mid">券商观点</span></div>
+        <h3>交银国际：终稿更严，有效产能或降至 200 万吨下</h3>
+        <div class="org">交银国际 · 文昊 / 郑民康</div>
+        <p>强调正式稿比征求意见稿更严，且补充了外购硅芯计耗、氢气折算等口径；引用硅业分会数据称 6.3—6.4 区间产量占比约 38%、6.3 以下仅约 45%；预计有效产能有望降至 200 万吨以下，首选颗粒硅龙头协鑫。</p>
+      </article>
+      <article class="report">
+        <div class="r-top"><span class="r-date">2026-07-27</span><span class="ev lo">行业观点</span></div>
+        <h3>索比光伏网：0.1 kgce 不是“40% 产能瞬间淘汰”</h3>
+        <div class="org">索比光伏网 · 尹也泽</div>
+        <p>6.3 与 6.4 的电力当量差只有约 <strong>0.814 kWh/kg</strong>，不足以让近 40% 产能集中卡在窄区间；真正杀伤力是核算边界收紧（外购半成品、外包工序、蒸汽/氢气折算标准化）。业内研判约 <strong>30%</strong> 高耗能低效产能被实质性清退；地方托底可能把 2027 的出清拖到 2028。</p>
+      </article>
+      <article class="report">
+        <div class="r-top"><span class="r-date">2026-07-24</span><span class="ev mid">媒体调研</span></div>
+        <h3>界面新闻：45% 是“名义产能”估算，龙头多已达标</h3>
+        <div class="org">界面新闻 · 席菁华</div>
+        <p>文章引 SMM 分析师史真伟：<strong>45% 的测算基于全部建成的名义产能</strong>；新旧产能统计口径不同，最终出清规模待配套细则。文章称龙头多晶硅产能能耗基本达标、部分先进产线优于 1 级；二三线面临“技改或到期关停”。</p>
+      </article>
+    </div>
+    <div class="big-callout" style="margin-top:16px;background:var(--blue-soft);border-color:#c6d8e8">
+      <div class="mark" style="color:var(--blue)">i</div>
+      <p style="color:#264762"><b>把机构观点归纳成一句话：</b>多数机构同意“标准长期会加速落后产能退出”，分歧集中在“多少是已停产产能”和“执法有多严格”。看多的一方看的是制度性供给弹性收窄；谨慎的一方看的是 38.5% 的开工率——标准先清掉的可能只是不贡献产量的名字。</p>
+    </div>
+  </section>
+
+  <section class="section" id="transmission">
+    <div class="section-head">
+      <div class="left"><span class="sec-no">06</span><h2>从标准到价格：怎么传导</h2></div>
+      <div class="aside">标准是慢变量；真正决定 2027 年价格弹性的，是执行、库存、需求和成本曲线。</div>
+    </div>
+    <div class="chain">
+      <div class="step"><div class="st">STEP 01</div><h4>门槛生效</h4><p>2027-01-01 起：存量达 3 级，新建/改扩建达 2 级。</p></div>
+      <div class="step"><div class="st">STEP 02</div><h4>合规成本上升</h4><p>低效产线要整改、限产或退出；二三线融资与技改能力承压。</p></div>
+      <div class="step"><div class="st">STEP 03</div><h4>名义产能下降</h4><p>老旧、高耗能产能退出；新增扩产受 2 级门槛约束。</p></div>
+      <div class="step"><div class="st">STEP 04</div><h4>有效供给弹性收窄</h4><p>价格回升时，行业难像过去一样靠重启闲置产能快速放量。</p></div>
+      <div class="step"><div class="st">STEP 05</div><h4>利润再分配</h4><p>低能耗龙头、颗粒硅受益；成本曲线及区域电价差异被放大。</p></div>
+    </div>
+    <div class="interpret">
+      <div class="box">
+        <h3>对光伏产业链的具体影响</h3>
+        <p><strong>多晶硅：</strong>影响最直接。棒状硅老旧存量是主要观察对象；颗粒硅因 3 级线低至 4.6，相对优势进一步显性化。</p>
+        <p><strong>硅片/电池/组件：</strong>标准还会同步约束硅片（现有 3 级）和组件能效。界面报道龙头硅片/组件企业已称达标；但中小组件企业面临效率门槛，清退压力可能先于硅料显现。</p>
+        <p><strong>需求端：</strong>能耗标准不刺激装机需求。若终端需求、库存和海外贸易环境不改善，能耗红利更可能体现为“成本曲线抬升/行业集中度提升”，而不是立刻出现价格大涨。</p>
+      </div>
+      <div class="box">
+        <h3>关键的不确定性</h3>
+        <p><strong>执法：</strong>标准没有逐企关停条款，地方节能监察的强度、整改期限和差别电价执行，决定“纸面淘汰”转成“实际退出”的速度。</p>
+        <p><strong>地方保护：</strong>索比提示，部分地方可能为了让企业继续经营而“输血”，把原预计 2027 年的出清拖到 2028 年。</p>
+        <p><strong>技改：</strong>6.3 不是不可跨越；能通过能源结构调整、设备改造达标的产线，不一定会退出，供给收缩可能打折。</p>
+        <p><strong>统计：</strong>25%、30%、45% 的分母不同；不要把名义产能、在产产能、产量和达标率混着用。</p>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-top:46px;margin-bottom:16px">
+      <div class="left"><span class="sec-no" style="background:var(--teal)">07</span><h2>接下来看什么</h2></div>
+      <div class="aside">与其猜“最终关多少”，不如跟踪能推翻或确认判断的信号。</div>
+    </div>
+    <div class="checklist">
+      <div class="check"><div class="box"></div><div><b>企业公告 / ESG 报告</b><span>是否披露综合能耗（kgce/kg）绝对值、分基地数据，以及“全部产能达标”或“部分产线整改”的明确表述。</span></div></div>
+      <div class="check"><div class="box"></div><div><b>地方节能监察与整改名单</b><span>关注各地节能监察计划、限期整改通知、差别电价/淘汰落后产能公告，以及首批被点名的产线。</span></div></div>
+      <div class="check"><div class="box"></div><div><b>月度产量、开工率与库存</b><span>名义产能退出若集中在已停产产能，月度产量和库存不会明显下降；只有开工率/产量下滑，供给收缩才是真的。</span></div></div>
+      <div class="check"><div class="box"></div><div><b>N 型致密料价格与价差</b><span>能耗政策若传导至供给，先看现货价格、颗粒硅/棒状硅价差及期货基差，而不是只看政策标题。</span></div></div>
+      <div class="check"><div class="box"></div><div><b>新增产能审批与技改</b><span>新建/改扩建执行 2 级门槛；跟踪技改项目能否让老产能“续命”，以及新增供给是否被卡住。</span></div></div>
+      <div class="check"><div class="box"></div><div><b>需求、出口与库存去化</b><span>标准是供给端慢变量；若需求继续弱、库存高，供给收缩对价格的拉动会被抵消。</span></div></div>
+    </div>
+    <div class="signal">
+      <div class="sig"><b>若看到：</b>地方公布逐企超标名单、明确整改期限并严格执行 → 供给收缩可能提前，2027 年更值得看多供给弹性收窄。</div>
+      <div class="sig"><b>若看到：</b>通威、协鑫之外多数龙头也明确“全部达标”，且被清退的多为已停产产能 → “大规模减产”叙事降温，价格仍回到需求/库存主导。</div>
+      <div class="sig"><b>若看到：</b>头部企业继续技改或低成本扩产、开工率回升 → 有效供给增加，纯靠能耗政策的涨价逻辑减弱。</div>
+      <div class="sig"><b>若看到：</b>库存与价格同步走弱、下游订单不见改善 → 即使标准利好供给，也不足以单独支撑价格趋势。</div>
+    </div>
+  </section>
+
+  <section class="section" id="sources">
+    <div class="section-head">
+      <div class="left"><span class="sec-no">08</span><h2>来源与口径</h2></div>
+      <div class="aside">检索/核对截止：2026 年 12 月 30 日。标准条文以官方原文为准；机构测算均为观点，不是官方执行结果。</div>
+    </div>
+    <div class="sources">
+      <div class="source"><span class="s-tag">[一手]</span><span>GB 29447-2026《硅多晶和锗单位产品能源消耗限额》，国家标准全文公开系统：<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=840273B02BDE1AD43E3CE1E707F3D386" target="_blank" rel="noopener">官方链接</a></span></div>
+      <div class="source"><span class="s-tag">[标准]</span><span>正式标准文本/表格：棒状硅 5.0/5.5/6.3；颗粒硅 3.6/4.0/4.6 kgce/kg；2026-06-27 发布，2027-01-01 实施；现有企业 3 级、新建/改扩建 2 级；附录 A 电力当量值 0.1229 kgce/kWh。</span></div>
+      <div class="source"><span class="s-tag">[公司]</span><span>通威股份 2026 年半年度报告（2026-08-26，证券之星公告页）：<a href="http://stock.stockstar.com/notice/SN2026082600041440.shtml" target="_blank" rel="noopener">半年报摘要</a>；高纯晶硅出货、24 项攻关、全部产能满足新标。</span></div>
+      <div class="source"><span class="s-tag">[公司]</span><span>协鑫科技 2026 中期报告及管理层讨论（2026-09，证券之星）：<a href="https://wap.stockstar.com/detail/RB2026092500004712" target="_blank" rel="noopener">颗粒硅产能/成本/市占率</a>；协鑫“100% 符合”回应见界面新闻 2026-07-24。</span></div>
+      <div class="source"><span class="s-tag">[公司]</span><span>新特能源 2026 中期报告摘录（证券之星，编码异常）：<a href="http://stock.stockstar.com/RB2026092500004784.shtml" target="_blank" rel="noopener">公告页</a>；2025 年产量/成本、2026H1 定性表述见华泰期货报告。</span></div>
+      <div class="source"><span class="s-tag">[媒体]</span><span>证券日报/中国金融信息网《光伏供给侧治理升级 低效产能出清加速》（2026-12-30）：<a href="https://m.cnfin.com/dz-lb//zixun/20261230/4515595_1.html" target="_blank" rel="noopener">裴会川 25%/30%/20%、SMM 观点</a></span></div>
+      <div class="source"><span class="s-tag">[媒体]</span><span>证券时报/期货日报（2026-12-20）：<a href="https://www.stcn.com/article/detail/4388432.html" target="_blank" rel="noopener">319.1 万吨名义产能、122.93 万吨产量、38.52% 开工率、中信建投观点</a></span></div>
+      <div class="source"><span class="s-tag">[媒体]</span><span>界面新闻《光伏能效大考全面拉开，产能出清力度有多大？》（2026-07-24）：<a href="https://m.jiemian.com/article/14821038.html" target="_blank" rel="noopener">45% 口径、SMM/中信建投/协鑫回应</a></span></div>
+      <div class="source"><span class="s-tag">[媒体]</span><span>索比光伏网《0.1kg标煤干掉40%多晶硅产能？没那么简单！》（2026-07-27）：<a href="https://m.solarbe.com/21-0-50026440-1.html" target="_blank" rel="noopener">0.814 kWh/kg、核算边界、约 30% 出清观点</a></span></div>
+      <div class="source"><span class="s-tag">[券商]</span><span>交银国际《多晶硅能耗新国标相比征求意见稿进一步收紧》（2026-07-22）摘要：<a href="https://4g.stockstar.com/detail/IG2026072300016956" target="_blank" rel="noopener">证券之星转载</a>；引用硅业分会 38%/45% 数据、有效产能 &lt;200 万吨判断。</span></div>
+      <div class="source"><span class="s-tag">[媒体]</span><span>财联社/中国能源网（2026-07-04，搜狐转载）：<a href="https://www.sohu.com/a/1045732420_121925623" target="_blank" rel="noopener">大全副总裁钱程 20%-30%、上海钢联 15%/51 万吨、通威/大全电耗口径</a></span></div>
+      <div class="source"><span class="s-tag">[研报]</span><span>华泰期货《光伏行业能耗政策专题》（2026-09-14，工作区研报）：公司成本/产量表、2020 年前产能 50—60 万吨、出清多为已停产产能、价格区间 33—40.7 元/kg（模型假设）。</span></div>
+      <div class="source"><span class="s-tag">[公司]</span><span>大全能源 2026 年半年度报告及华泰期货汇总：产量 87,077 吨、销量 19,672 吨、现金成本 34.75 元/kg、单位成本 60.69 元/kg、售价 30.63 元/kg。</span></div>
+    </div>
+    <p class="footer-note">边界说明：① 本报告所述“25%”“30%”“15%”“20%—30%”“45%”来自不同机构、不同日期、不同分母，不能相加或互相替代；② 上市公司的“现金成本/单位电耗/还原电耗”不等于“综合能耗 kgce/kg”，本报告未据此判定任何企业超标；③ 标准文本本身没有逐企关停名单，实际整改/退出取决于后续节能监察与配套法规；④ 本报告为公开信息整理与研究性分析，不构成投资建议。数据截至 2026-12-30。</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  // 产能口径切换
+  var btns = document.querySelectorAll('.seg button');
+  var capNum = document.getElementById('capNum');
+  var outNum = document.getElementById('outNum');
+  var capDesc = document.getElementById('capDesc');
+  var capBar = document.getElementById('capBar');
+  var capBase = document.getElementById('capBase');
+  function setCap(btn){
+    btns.forEach(function(b){b.setAttribute('aria-pressed', b===btn ? 'true' : 'false');});
+    var cap = parseFloat(btn.dataset.cap);
+    capNum.textContent = cap.toFixed(1);
+    outNum.textContent = btn.dataset.out;
+    capDesc.textContent = btn.dataset.desc;
+    capBar.style.width = Math.min(100, cap / 319.1 * 100).toFixed(1) + '%';
+    capBase.innerHTML = '当前口径：<b>' + cap.toFixed(1) + ' 万吨</b> / 名义产能 319.1 万吨';
+  }
+  btns.forEach(function(btn){ btn.addEventListener('click', function(){ setCap(btn); }); });
+
+  // 目录高亮
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function active(){
+    var y = window.scrollY + 150;
+    var idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= y) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', active, {passive:true});
+  active();
+})();
+</script>
+</body>
+</html>
